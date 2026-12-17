@@ -67,5 +67,11 @@
 7. Блок NumPy
 Одномерный массив values (points): shape = (880,)
 values.mean() = 57.87
+np.median(values) = 56.00
 values.max() = 106
 Булева маска above_average = values[values > values.mean()]: len(above_average) = 428
+Двумерный массив table ([played, points]): shape = (880, 2)
+Срез table[:3, :2]:
+[[38 95]
+ [38 83]
+ [38 77]]

@@ -1,0 +1,881 @@
+key_id,season_id,season,tier,division,subdivision,position,team_id,team_name,played,wins,draws,losses,goals_for,goals_against,goal_difference,points,point_adjustment
+7901,S-2004-1,2004,1,Premier League,None,1,T-051,Chelsea,38,29,8,1,72,15,57,95,0
+7902,S-2004-1,2004,1,Premier League,None,2,T-029,Arsenal,38,25,8,5,87,36,51,83,0
+7903,S-2004-1,2004,1,Premier League,None,3,T-022,Manchester United,38,22,11,5,58,26,32,77,0
+7904,S-2004-1,2004,1,Premier League,None,4,T-007,Everton,38,18,7,13,45,46,-1,61,0
+7905,S-2004-1,2004,1,Premier League,None,5,T-030,Liverpool,38,17,7,14,52,41,11,58,0
+7906,S-2004-1,2004,1,Premier League,None,6,T-004,Bolton Wanderers,38,16,10,12,49,44,5,58,0
+7907,S-2004-1,2004,1,Premier League,None,7,T-045,Middlesbrough,38,14,13,11,53,46,7,55,0
+7908,S-2004-1,2004,1,Premier League,None,8,T-021,Manchester City,38,13,13,12,47,39,8,52,0
+7909,S-2004-1,2004,1,Premier League,None,9,T-058,Tottenham Hotspur,38,14,10,14,47,41,6,52,0
+7910,S-2004-1,2004,1,Premier League,None,10,T-002,Aston Villa,38,12,11,15,45,52,-7,47,0
+7911,S-2004-1,2004,1,Premier League,None,11,T-090,Charlton Athletic,38,12,10,16,42,58,-16,46,0
+7912,S-2004-1,2004,1,Premier League,None,12,T-015,Birmingham City,38,11,12,15,40,46,-6,45,0
+7913,S-2004-1,2004,1,Premier League,None,13,T-055,Fulham,38,12,8,18,52,60,-8,44,0
+7914,S-2004-1,2004,1,Premier League,None,14,T-032,Newcastle United,38,10,14,14,47,57,-10,44,0
+7915,S-2004-1,2004,1,Premier League,None,15,T-003,Blackburn Rovers,38,9,15,14,32,43,-11,42,0
+7916,S-2004-1,2004,1,Premier League,None,16,T-078,Portsmouth,38,10,9,19,43,59,-16,39,0
+7917,S-2004-1,2004,1,Premier League,None,17,T-011,West Bromwich Albion,38,6,16,16,36,61,-25,34,0
+7918,S-2004-1,2004,1,Premier League,None,18,T-068,Crystal Palace,38,7,12,19,41,62,-21,33,0
+7919,S-2004-1,2004,1,Premier League,None,19,T-076,Norwich City,38,7,12,19,42,77,-35,33,0
+7920,S-2004-1,2004,1,Premier League,None,20,T-081,Southampton,38,6,14,18,45,66,-21,32,0
+7921,S-2004-2,2004,2,Championship,None,1,T-013,Sunderland,46,29,7,10,76,41,35,94,0
+7922,S-2004-2,2004,2,Championship,None,2,T-122,Wigan Athletic,46,25,12,9,79,35,44,87,0
+7923,S-2004-2,2004,2,Championship,None,3,T-112,Ipswich Town,46,24,13,9,85,56,29,85,0
+7924,S-2004-2,2004,2,Championship,None,4,T-006,Derby County,46,22,10,14,71,60,11,76,0
+7925,S-2004-2,2004,2,Championship,None,5,T-009,Preston North End,46,21,12,13,67,58,9,75,0
+7926,S-2004-2,2004,2,Championship,None,6,T-063,West Ham United,46,21,10,15,66,56,10,73,0
+7927,S-2004-2,2004,2,Championship,None,7,T-080,Reading,46,19,13,14,51,44,7,70,0
+7928,S-2004-2,2004,2,Championship,None,8,T-026,Sheffield United,46,18,13,15,57,56,1,67,0
+7929,S-2004-2,2004,2,Championship,None,9,T-012,Wolverhampton Wanderers,46,15,21,10,72,59,13,66,0
+7930,S-2004-2,2004,2,Championship,None,10,T-073,Millwall,46,18,12,16,51,45,6,66,0
+7931,S-2004-2,2004,2,Championship,None,11,T-079,Queens Park Rangers,46,17,11,18,54,58,-4,62,0
+7932,S-2004-2,2004,2,Championship,None,12,T-010,Stoke City,46,17,10,19,36,38,-2,61,0
+7933,S-2004-2,2004,2,Championship,None,13,T-005,Burnley,46,15,15,16,38,39,-1,60,0
+7934,S-2004-2,2004,2,Championship,None,14,T-071,Leeds United,46,14,18,14,49,52,-3,60,0
+7935,S-2004-2,2004,2,Championship,None,15,T-036,Leicester City,46,12,21,13,49,46,3,57,0
+7936,S-2004-2,2004,2,Championship,None,16,T-067,Cardiff City,46,13,15,18,48,51,-3,54,0
+7937,S-2004-2,2004,2,Championship,None,17,T-077,Plymouth Argyle,46,14,11,21,52,64,-12,53,0
+7938,S-2004-2,2004,2,Championship,None,18,T-085,Watford,46,12,16,18,52,59,-7,52,0
+7939,S-2004-2,2004,2,Championship,None,19,T-060,Coventry City,46,13,13,20,61,73,-12,52,0
+7940,S-2004-2,2004,2,Championship,None,20,T-065,Brighton & Hove Albion,46,13,12,21,40,65,-25,51,0
+7941,S-2004-2,2004,2,Championship,None,21,T-018,Crewe Alexandra,46,12,14,20,66,86,-20,50,0
+7942,S-2004-2,2004,2,Championship,None,22,T-070,Gillingham,46,12,14,20,45,66,-21,50,0
+7943,S-2004-2,2004,2,Championship,None,23,T-024,Nottingham Forest,46,9,17,20,42,66,-24,44,0
+7944,S-2004-2,2004,2,Championship,None,24,T-104,Rotherham United,46,5,14,27,35,69,-34,29,0
+7993,S-2005-1,2005,1,Premier League,None,1,T-051,Chelsea,38,29,4,5,72,22,50,91,0
+7994,S-2005-1,2005,1,Premier League,None,2,T-022,Manchester United,38,25,8,5,72,34,38,83,0
+7995,S-2005-1,2005,1,Premier League,None,3,T-030,Liverpool,38,25,7,6,57,25,32,82,0
+7996,S-2005-1,2005,1,Premier League,None,4,T-029,Arsenal,38,20,7,11,68,31,37,67,0
+7997,S-2005-1,2005,1,Premier League,None,5,T-058,Tottenham Hotspur,38,18,11,9,53,38,15,65,0
+7998,S-2005-1,2005,1,Premier League,None,6,T-003,Blackburn Rovers,38,19,6,13,51,42,9,63,0
+7999,S-2005-1,2005,1,Premier League,None,7,T-032,Newcastle United,38,17,7,14,47,42,5,58,0
+8000,S-2005-1,2005,1,Premier League,None,8,T-004,Bolton Wanderers,38,15,11,12,49,41,8,56,0
+8001,S-2005-1,2005,1,Premier League,None,9,T-063,West Ham United,38,16,7,15,52,55,-3,55,0
+8002,S-2005-1,2005,1,Premier League,None,10,T-122,Wigan Athletic,38,15,6,17,45,52,-7,51,0
+8003,S-2005-1,2005,1,Premier League,None,11,T-007,Everton,38,14,8,16,34,49,-15,50,0
+8004,S-2005-1,2005,1,Premier League,None,12,T-055,Fulham,38,14,6,18,48,58,-10,48,0
+8005,S-2005-1,2005,1,Premier League,None,13,T-090,Charlton Athletic,38,13,8,17,41,55,-14,47,0
+8006,S-2005-1,2005,1,Premier League,None,14,T-045,Middlesbrough,38,12,9,17,48,58,-10,45,0
+8007,S-2005-1,2005,1,Premier League,None,15,T-021,Manchester City,38,13,4,21,43,48,-5,43,0
+8008,S-2005-1,2005,1,Premier League,None,16,T-002,Aston Villa,38,10,12,16,42,55,-13,42,0
+8009,S-2005-1,2005,1,Premier League,None,17,T-078,Portsmouth,38,10,8,20,37,62,-25,38,0
+8010,S-2005-1,2005,1,Premier League,None,18,T-015,Birmingham City,38,8,10,20,28,50,-22,34,0
+8011,S-2005-1,2005,1,Premier League,None,19,T-011,West Bromwich Albion,38,7,9,22,31,58,-27,30,0
+8012,S-2005-1,2005,1,Premier League,None,20,T-013,Sunderland,38,3,6,29,26,69,-43,15,0
+8013,S-2005-2,2005,2,Championship,None,1,T-080,Reading,46,31,13,2,99,32,67,106,0
+8014,S-2005-2,2005,2,Championship,None,2,T-026,Sheffield United,46,26,12,8,76,46,30,90,0
+8015,S-2005-2,2005,2,Championship,None,3,T-085,Watford,46,22,15,9,77,53,24,81,0
+8016,S-2005-2,2005,2,Championship,None,4,T-009,Preston North End,46,20,20,6,59,30,29,80,0
+8017,S-2005-2,2005,2,Championship,None,5,T-071,Leeds United,46,21,15,10,57,38,19,78,0
+8018,S-2005-2,2005,2,Championship,None,6,T-068,Crystal Palace,46,21,12,13,67,48,19,75,0
+8019,S-2005-2,2005,2,Championship,None,7,T-012,Wolverhampton Wanderers,46,16,19,11,50,42,8,67,0
+8020,S-2005-2,2005,2,Championship,None,8,T-060,Coventry City,46,16,15,15,62,65,-3,63,0
+8021,S-2005-2,2005,2,Championship,None,9,T-076,Norwich City,46,18,8,20,56,65,-9,62,0
+8022,S-2005-2,2005,2,Championship,None,10,T-040,Luton Town,46,17,10,19,66,67,-1,61,0
+8023,S-2005-2,2005,2,Championship,None,11,T-067,Cardiff City,46,16,12,18,58,59,-1,60,0
+8024,S-2005-2,2005,2,Championship,None,12,T-081,Southampton,46,13,19,14,49,50,-1,58,0
+8025,S-2005-2,2005,2,Championship,None,13,T-010,Stoke City,46,17,7,22,54,63,-9,58,0
+8026,S-2005-2,2005,2,Championship,None,14,T-077,Plymouth Argyle,46,13,17,16,39,46,-7,56,0
+8027,S-2005-2,2005,2,Championship,None,15,T-112,Ipswich Town,46,14,14,18,53,66,-13,56,0
+8028,S-2005-2,2005,2,Championship,None,16,T-036,Leicester City,46,13,15,18,51,59,-8,54,0
+8029,S-2005-2,2005,2,Championship,None,17,T-005,Burnley,46,14,12,20,46,54,-8,54,0
+8030,S-2005-2,2005,2,Championship,None,18,T-052,Hull City,46,12,16,18,49,55,-6,52,0
+8031,S-2005-2,2005,2,Championship,None,19,T-027,Sheffield Wednesday,46,13,13,20,39,52,-13,52,0
+8032,S-2005-2,2005,2,Championship,None,20,T-006,Derby County,46,10,20,16,53,67,-14,50,0
+8033,S-2005-2,2005,2,Championship,None,21,T-079,Queens Park Rangers,46,12,14,20,50,65,-15,50,0
+8034,S-2005-2,2005,2,Championship,None,22,T-018,Crewe Alexandra,46,9,15,22,57,86,-29,42,0
+8035,S-2005-2,2005,2,Championship,None,23,T-073,Millwall,46,8,16,22,35,62,-27,40,0
+8036,S-2005-2,2005,2,Championship,None,24,T-065,Brighton & Hove Albion,46,7,17,22,39,71,-32,38,0
+8085,S-2006-1,2006,1,Premier League,None,1,T-022,Manchester United,38,28,5,5,83,27,56,89,0
+8086,S-2006-1,2006,1,Premier League,None,2,T-051,Chelsea,38,24,11,3,64,24,40,83,0
+8087,S-2006-1,2006,1,Premier League,None,3,T-030,Liverpool,38,20,8,10,57,27,30,68,0
+8088,S-2006-1,2006,1,Premier League,None,4,T-029,Arsenal,38,19,11,8,63,35,28,68,0
+8089,S-2006-1,2006,1,Premier League,None,5,T-058,Tottenham Hotspur,38,17,9,12,57,54,3,60,0
+8090,S-2006-1,2006,1,Premier League,None,6,T-007,Everton,38,15,13,10,52,36,16,58,0
+8091,S-2006-1,2006,1,Premier League,None,7,T-004,Bolton Wanderers,38,16,8,14,47,52,-5,56,0
+8092,S-2006-1,2006,1,Premier League,None,8,T-080,Reading,38,16,7,15,52,47,5,55,0
+8093,S-2006-1,2006,1,Premier League,None,9,T-078,Portsmouth,38,14,12,12,45,42,3,54,0
+8094,S-2006-1,2006,1,Premier League,None,10,T-003,Blackburn Rovers,38,15,7,16,52,54,-2,52,0
+8095,S-2006-1,2006,1,Premier League,None,11,T-002,Aston Villa,38,11,17,10,43,41,2,50,0
+8096,S-2006-1,2006,1,Premier League,None,12,T-045,Middlesbrough,38,12,10,16,44,49,-5,46,0
+8097,S-2006-1,2006,1,Premier League,None,13,T-032,Newcastle United,38,11,10,17,38,47,-9,43,0
+8098,S-2006-1,2006,1,Premier League,None,14,T-021,Manchester City,38,11,9,18,29,44,-15,42,0
+8099,S-2006-1,2006,1,Premier League,None,15,T-063,West Ham United,38,12,5,21,35,59,-24,41,0
+8100,S-2006-1,2006,1,Premier League,None,16,T-055,Fulham,38,8,15,15,38,60,-22,39,0
+8101,S-2006-1,2006,1,Premier League,None,17,T-122,Wigan Athletic,38,10,8,20,37,59,-22,38,0
+8102,S-2006-1,2006,1,Premier League,None,18,T-026,Sheffield United,38,10,8,20,32,55,-23,38,0
+8103,S-2006-1,2006,1,Premier League,None,19,T-090,Charlton Athletic,38,8,10,20,34,60,-26,34,0
+8104,S-2006-1,2006,1,Premier League,None,20,T-085,Watford,38,5,13,20,29,59,-30,28,0
+8105,S-2006-2,2006,2,Championship,None,1,T-013,Sunderland,46,27,7,12,76,47,29,88,0
+8106,S-2006-2,2006,2,Championship,None,2,T-015,Birmingham City,46,26,8,12,67,42,25,86,0
+8107,S-2006-2,2006,2,Championship,None,3,T-006,Derby County,46,25,9,12,62,46,16,84,0
+8108,S-2006-2,2006,2,Championship,None,4,T-011,West Bromwich Albion,46,22,10,14,81,55,26,76,0
+8109,S-2006-2,2006,2,Championship,None,5,T-012,Wolverhampton Wanderers,46,22,10,14,59,56,3,76,0
+8110,S-2006-2,2006,2,Championship,None,6,T-081,Southampton,46,21,12,13,77,53,24,75,0
+8111,S-2006-2,2006,2,Championship,None,7,T-009,Preston North End,46,22,8,16,64,53,11,74,0
+8112,S-2006-2,2006,2,Championship,None,8,T-010,Stoke City,46,19,16,11,62,41,21,73,0
+8113,S-2006-2,2006,2,Championship,None,9,T-027,Sheffield Wednesday,46,20,11,15,70,66,4,71,0
+8114,S-2006-2,2006,2,Championship,None,10,T-113,Colchester United,46,20,9,17,70,56,14,69,0
+8115,S-2006-2,2006,2,Championship,None,11,T-077,Plymouth Argyle,46,17,16,13,63,62,1,67,0
+8116,S-2006-2,2006,2,Championship,None,12,T-068,Crystal Palace,46,18,11,17,59,51,8,65,0
+8117,S-2006-2,2006,2,Championship,None,13,T-067,Cardiff City,46,17,13,16,57,53,4,64,0
+8118,S-2006-2,2006,2,Championship,None,14,T-112,Ipswich Town,46,18,8,20,64,59,5,62,0
+8119,S-2006-2,2006,2,Championship,None,15,T-005,Burnley,46,15,12,19,52,49,3,57,0
+8120,S-2006-2,2006,2,Championship,None,16,T-076,Norwich City,46,16,9,21,56,71,-15,57,0
+8121,S-2006-2,2006,2,Championship,None,17,T-060,Coventry City,46,16,8,22,47,62,-15,56,0
+8122,S-2006-2,2006,2,Championship,None,18,T-079,Queens Park Rangers,46,14,11,21,54,68,-14,53,0
+8123,S-2006-2,2006,2,Championship,None,19,T-036,Leicester City,46,13,14,19,49,64,-15,53,0
+8124,S-2006-2,2006,2,Championship,None,20,T-041,Barnsley,46,15,5,26,53,85,-32,50,0
+8125,S-2006-2,2006,2,Championship,None,21,T-052,Hull City,46,13,10,23,51,67,-16,49,0
+8126,S-2006-2,2006,2,Championship,None,22,T-082,Southend United,46,10,12,24,47,80,-33,42,0
+8127,S-2006-2,2006,2,Championship,None,23,T-040,Luton Town,46,10,10,26,53,81,-28,40,0
+8128,S-2006-2,2006,2,Championship,None,24,T-071,Leeds United,46,13,7,26,46,72,-26,36,-10
+8177,S-2007-1,2007,1,Premier League,None,1,T-022,Manchester United,38,27,6,5,80,22,58,87,0
+8178,S-2007-1,2007,1,Premier League,None,2,T-051,Chelsea,38,25,10,3,65,26,39,85,0
+8179,S-2007-1,2007,1,Premier League,None,3,T-029,Arsenal,38,24,11,3,74,31,43,83,0
+8180,S-2007-1,2007,1,Premier League,None,4,T-030,Liverpool,38,21,13,4,67,28,39,76,0
+8181,S-2007-1,2007,1,Premier League,None,5,T-007,Everton,38,19,8,11,55,33,22,65,0
+8182,S-2007-1,2007,1,Premier League,None,6,T-002,Aston Villa,38,16,12,10,71,51,20,60,0
+8183,S-2007-1,2007,1,Premier League,None,7,T-003,Blackburn Rovers,38,15,13,10,50,48,2,58,0
+8184,S-2007-1,2007,1,Premier League,None,8,T-078,Portsmouth,38,16,9,13,48,40,8,57,0
+8185,S-2007-1,2007,1,Premier League,None,9,T-021,Manchester City,38,15,10,13,45,53,-8,55,0
+8186,S-2007-1,2007,1,Premier League,None,10,T-063,West Ham United,38,13,10,15,42,50,-8,49,0
+8187,S-2007-1,2007,1,Premier League,None,11,T-058,Tottenham Hotspur,38,11,13,14,66,61,5,46,0
+8188,S-2007-1,2007,1,Premier League,None,12,T-032,Newcastle United,38,11,10,17,45,65,-20,43,0
+8189,S-2007-1,2007,1,Premier League,None,13,T-045,Middlesbrough,38,10,12,16,43,53,-10,42,0
+8190,S-2007-1,2007,1,Premier League,None,14,T-122,Wigan Athletic,38,10,10,18,34,51,-17,40,0
+8191,S-2007-1,2007,1,Premier League,None,15,T-013,Sunderland,38,11,6,21,36,59,-23,39,0
+8192,S-2007-1,2007,1,Premier League,None,16,T-004,Bolton Wanderers,38,9,10,19,36,54,-18,37,0
+8193,S-2007-1,2007,1,Premier League,None,17,T-055,Fulham,38,8,12,18,38,60,-22,36,0
+8194,S-2007-1,2007,1,Premier League,None,18,T-080,Reading,38,10,6,22,41,66,-25,36,0
+8195,S-2007-1,2007,1,Premier League,None,19,T-015,Birmingham City,38,8,11,19,46,62,-16,35,0
+8196,S-2007-1,2007,1,Premier League,None,20,T-006,Derby County,38,1,8,29,20,89,-69,11,0
+8197,S-2007-2,2007,2,Championship,None,1,T-011,West Bromwich Albion,46,23,12,11,88,55,33,81,0
+8198,S-2007-2,2007,2,Championship,None,2,T-010,Stoke City,46,21,16,9,69,55,14,79,0
+8199,S-2007-2,2007,2,Championship,None,3,T-052,Hull City,46,21,12,13,65,47,18,75,0
+8200,S-2007-2,2007,2,Championship,None,4,T-047,Bristol City,46,20,14,12,54,53,1,74,0
+8201,S-2007-2,2007,2,Championship,None,5,T-068,Crystal Palace,46,18,17,11,58,42,16,71,0
+8202,S-2007-2,2007,2,Championship,None,6,T-085,Watford,46,18,16,12,62,56,6,70,0
+8203,S-2007-2,2007,2,Championship,None,7,T-012,Wolverhampton Wanderers,46,18,16,12,53,48,5,70,0
+8204,S-2007-2,2007,2,Championship,None,8,T-112,Ipswich Town,46,18,15,13,65,56,9,69,0
+8205,S-2007-2,2007,2,Championship,None,9,T-026,Sheffield United,46,17,15,14,56,51,5,66,0
+8206,S-2007-2,2007,2,Championship,None,10,T-077,Plymouth Argyle,46,17,13,16,60,50,10,64,0
+8207,S-2007-2,2007,2,Championship,None,11,T-090,Charlton Athletic,46,17,13,16,63,58,5,64,0
+8208,S-2007-2,2007,2,Championship,None,12,T-067,Cardiff City,46,16,16,14,59,55,4,64,0
+8209,S-2007-2,2007,2,Championship,None,13,T-005,Burnley,46,16,14,16,60,67,-7,62,0
+8210,S-2007-2,2007,2,Championship,None,14,T-079,Queens Park Rangers,46,14,16,16,60,66,-6,58,0
+8211,S-2007-2,2007,2,Championship,None,15,T-009,Preston North End,46,15,11,20,50,56,-6,56,0
+8212,S-2007-2,2007,2,Championship,None,16,T-027,Sheffield Wednesday,46,14,13,19,54,55,-1,55,0
+8213,S-2007-2,2007,2,Championship,None,17,T-076,Norwich City,46,15,10,21,49,59,-10,55,0
+8214,S-2007-2,2007,2,Championship,None,18,T-041,Barnsley,46,14,13,19,52,65,-13,55,0
+8215,S-2007-2,2007,2,Championship,None,19,T-038,Blackpool,46,12,18,16,59,64,-5,54,0
+8216,S-2007-2,2007,2,Championship,None,20,T-081,Southampton,46,13,15,18,56,72,-16,54,0
+8217,S-2007-2,2007,2,Championship,None,21,T-060,Coventry City,46,14,11,21,52,64,-12,53,0
+8218,S-2007-2,2007,2,Championship,None,22,T-036,Leicester City,46,12,16,18,42,45,-3,52,0
+8219,S-2007-2,2007,2,Championship,None,23,T-114,Scunthorpe United,46,11,13,22,46,69,-23,46,0
+8220,S-2007-2,2007,2,Championship,None,24,T-113,Colchester United,46,7,17,22,62,86,-24,38,0
+8269,S-2008-1,2008,1,Premier League,None,1,T-022,Manchester United,38,28,6,4,68,24,44,90,0
+8270,S-2008-1,2008,1,Premier League,None,2,T-030,Liverpool,38,25,11,2,77,27,50,86,0
+8271,S-2008-1,2008,1,Premier League,None,3,T-051,Chelsea,38,25,8,5,68,24,44,83,0
+8272,S-2008-1,2008,1,Premier League,None,4,T-029,Arsenal,38,20,12,6,68,37,31,72,0
+8273,S-2008-1,2008,1,Premier League,None,5,T-007,Everton,38,17,12,9,55,37,18,63,0
+8274,S-2008-1,2008,1,Premier League,None,6,T-002,Aston Villa,38,17,11,10,54,48,6,62,0
+8275,S-2008-1,2008,1,Premier League,None,7,T-055,Fulham,38,14,11,13,39,34,5,53,0
+8276,S-2008-1,2008,1,Premier League,None,8,T-058,Tottenham Hotspur,38,14,9,15,45,45,0,51,0
+8277,S-2008-1,2008,1,Premier League,None,9,T-063,West Ham United,38,14,9,15,42,45,-3,51,0
+8278,S-2008-1,2008,1,Premier League,None,10,T-021,Manchester City,38,15,5,18,58,50,8,50,0
+8279,S-2008-1,2008,1,Premier League,None,11,T-122,Wigan Athletic,38,12,9,17,34,45,-11,45,0
+8280,S-2008-1,2008,1,Premier League,None,12,T-010,Stoke City,38,12,9,17,38,55,-17,45,0
+8281,S-2008-1,2008,1,Premier League,None,13,T-004,Bolton Wanderers,38,11,8,19,41,53,-12,41,0
+8282,S-2008-1,2008,1,Premier League,None,14,T-078,Portsmouth,38,10,11,17,38,57,-19,41,0
+8283,S-2008-1,2008,1,Premier League,None,15,T-003,Blackburn Rovers,38,10,11,17,40,60,-20,41,0
+8284,S-2008-1,2008,1,Premier League,None,16,T-013,Sunderland,38,9,9,20,34,54,-20,36,0
+8285,S-2008-1,2008,1,Premier League,None,17,T-052,Hull City,38,8,11,19,39,64,-25,35,0
+8286,S-2008-1,2008,1,Premier League,None,18,T-032,Newcastle United,38,7,13,18,40,59,-19,34,0
+8287,S-2008-1,2008,1,Premier League,None,19,T-045,Middlesbrough,38,7,11,20,28,57,-29,32,0
+8288,S-2008-1,2008,1,Premier League,None,20,T-011,West Bromwich Albion,38,8,8,22,36,67,-31,32,0
+8289,S-2008-2,2008,2,Championship,None,1,T-012,Wolverhampton Wanderers,46,27,9,10,80,52,28,90,0
+8290,S-2008-2,2008,2,Championship,None,2,T-015,Birmingham City,46,23,14,9,54,37,17,83,0
+8291,S-2008-2,2008,2,Championship,None,3,T-026,Sheffield United,46,22,14,10,64,39,25,80,0
+8292,S-2008-2,2008,2,Championship,None,4,T-080,Reading,46,21,14,11,72,40,32,77,0
+8293,S-2008-2,2008,2,Championship,None,5,T-005,Burnley,46,21,13,12,72,60,12,76,0
+8294,S-2008-2,2008,2,Championship,None,6,T-009,Preston North End,46,21,11,14,66,54,12,74,0
+8295,S-2008-2,2008,2,Championship,None,7,T-067,Cardiff City,46,19,17,10,65,53,12,74,0
+8296,S-2008-2,2008,2,Championship,None,8,T-083,Swansea City,46,16,20,10,63,50,13,68,0
+8297,S-2008-2,2008,2,Championship,None,9,T-112,Ipswich Town,46,17,15,14,62,53,9,66,0
+8298,S-2008-2,2008,2,Championship,None,10,T-047,Bristol City,46,15,16,15,54,54,0,61,0
+8299,S-2008-2,2008,2,Championship,None,11,T-079,Queens Park Rangers,46,15,16,15,42,44,-2,61,0
+8300,S-2008-2,2008,2,Championship,None,12,T-027,Sheffield Wednesday,46,16,13,17,51,58,-7,61,0
+8301,S-2008-2,2008,2,Championship,None,13,T-085,Watford,46,16,10,20,68,72,-4,58,0
+8302,S-2008-2,2008,2,Championship,None,14,T-049,Doncaster Rovers,46,17,7,22,42,53,-11,58,0
+8303,S-2008-2,2008,2,Championship,None,15,T-068,Crystal Palace,46,15,12,19,52,55,-3,56,-1
+8304,S-2008-2,2008,2,Championship,None,16,T-038,Blackpool,46,13,17,16,47,58,-11,56,0
+8305,S-2008-2,2008,2,Championship,None,17,T-060,Coventry City,46,13,15,18,47,58,-11,54,0
+8306,S-2008-2,2008,2,Championship,None,18,T-006,Derby County,46,14,12,20,55,67,-12,54,0
+8307,S-2008-2,2008,2,Championship,None,19,T-024,Nottingham Forest,46,13,14,19,50,65,-15,53,0
+8308,S-2008-2,2008,2,Championship,None,20,T-041,Barnsley,46,13,13,20,45,58,-13,52,0
+8309,S-2008-2,2008,2,Championship,None,21,T-077,Plymouth Argyle,46,13,12,21,44,57,-13,51,0
+8310,S-2008-2,2008,2,Championship,None,22,T-076,Norwich City,46,12,10,24,57,70,-13,46,0
+8311,S-2008-2,2008,2,Championship,None,23,T-081,Southampton,46,10,15,21,46,69,-23,45,0
+8312,S-2008-2,2008,2,Championship,None,24,T-090,Charlton Athletic,46,8,15,23,52,74,-22,39,0
+8361,S-2009-1,2009,1,Premier League,None,1,T-051,Chelsea,38,27,5,6,103,32,71,86,0
+8362,S-2009-1,2009,1,Premier League,None,2,T-022,Manchester United,38,27,4,7,86,28,58,85,0
+8363,S-2009-1,2009,1,Premier League,None,3,T-029,Arsenal,38,23,6,9,83,41,42,75,0
+8364,S-2009-1,2009,1,Premier League,None,4,T-058,Tottenham Hotspur,38,21,7,10,67,41,26,70,0
+8365,S-2009-1,2009,1,Premier League,None,5,T-021,Manchester City,38,18,13,7,73,45,28,67,0
+8366,S-2009-1,2009,1,Premier League,None,6,T-002,Aston Villa,38,17,13,8,52,39,13,64,0
+8367,S-2009-1,2009,1,Premier League,None,7,T-030,Liverpool,38,18,9,11,61,35,26,63,0
+8368,S-2009-1,2009,1,Premier League,None,8,T-007,Everton,38,16,13,9,60,49,11,61,0
+8369,S-2009-1,2009,1,Premier League,None,9,T-015,Birmingham City,38,13,11,14,38,47,-9,50,0
+8370,S-2009-1,2009,1,Premier League,None,10,T-003,Blackburn Rovers,38,13,11,14,41,55,-14,50,0
+8371,S-2009-1,2009,1,Premier League,None,11,T-010,Stoke City,38,11,14,13,34,48,-14,47,0
+8372,S-2009-1,2009,1,Premier League,None,12,T-055,Fulham,38,12,10,16,39,46,-7,46,0
+8373,S-2009-1,2009,1,Premier League,None,13,T-013,Sunderland,38,11,11,16,48,56,-8,44,0
+8374,S-2009-1,2009,1,Premier League,None,14,T-004,Bolton Wanderers,38,10,9,19,42,67,-25,39,0
+8375,S-2009-1,2009,1,Premier League,None,15,T-012,Wolverhampton Wanderers,38,9,11,18,32,56,-24,38,0
+8376,S-2009-1,2009,1,Premier League,None,16,T-122,Wigan Athletic,38,9,9,20,37,79,-42,36,0
+8377,S-2009-1,2009,1,Premier League,None,17,T-063,West Ham United,38,8,11,19,47,66,-19,35,0
+8378,S-2009-1,2009,1,Premier League,None,18,T-005,Burnley,38,8,6,24,42,82,-40,30,0
+8379,S-2009-1,2009,1,Premier League,None,19,T-052,Hull City,38,6,12,20,34,75,-41,30,0
+8380,S-2009-1,2009,1,Premier League,None,20,T-078,Portsmouth,38,7,7,24,34,66,-32,19,-9
+8381,S-2009-2,2009,2,Championship,None,1,T-032,Newcastle United,46,30,12,4,90,35,55,102,0
+8382,S-2009-2,2009,2,Championship,None,2,T-011,West Bromwich Albion,46,26,13,7,89,48,41,91,0
+8383,S-2009-2,2009,2,Championship,None,3,T-024,Nottingham Forest,46,22,13,11,65,40,25,79,0
+8384,S-2009-2,2009,2,Championship,None,4,T-067,Cardiff City,46,22,10,14,73,54,19,76,0
+8385,S-2009-2,2009,2,Championship,None,5,T-036,Leicester City,46,21,13,12,61,45,16,76,0
+8386,S-2009-2,2009,2,Championship,None,6,T-038,Blackpool,46,19,13,14,74,58,16,70,0
+8387,S-2009-2,2009,2,Championship,None,7,T-083,Swansea City,46,17,18,11,40,37,3,69,0
+8388,S-2009-2,2009,2,Championship,None,8,T-026,Sheffield United,46,17,14,15,62,55,7,65,0
+8389,S-2009-2,2009,2,Championship,None,9,T-080,Reading,46,17,12,17,68,63,5,63,0
+8390,S-2009-2,2009,2,Championship,None,10,T-047,Bristol City,46,15,18,13,56,65,-9,63,0
+8391,S-2009-2,2009,2,Championship,None,11,T-045,Middlesbrough,46,16,14,16,58,50,8,62,0
+8392,S-2009-2,2009,2,Championship,None,12,T-049,Doncaster Rovers,46,15,15,16,59,58,1,60,0
+8393,S-2009-2,2009,2,Championship,None,13,T-079,Queens Park Rangers,46,14,15,17,58,65,-7,57,0
+8394,S-2009-2,2009,2,Championship,None,14,T-006,Derby County,46,15,11,20,53,63,-10,56,0
+8395,S-2009-2,2009,2,Championship,None,15,T-112,Ipswich Town,46,12,20,14,50,61,-11,56,0
+8396,S-2009-2,2009,2,Championship,None,16,T-085,Watford,46,14,12,20,61,68,-7,54,0
+8397,S-2009-2,2009,2,Championship,None,17,T-009,Preston North End,46,13,15,18,58,73,-15,54,0
+8398,S-2009-2,2009,2,Championship,None,18,T-041,Barnsley,46,14,12,20,53,69,-16,54,0
+8399,S-2009-2,2009,2,Championship,None,19,T-060,Coventry City,46,13,15,18,47,64,-17,54,0
+8400,S-2009-2,2009,2,Championship,None,20,T-114,Scunthorpe United,46,14,10,22,62,84,-22,52,0
+8401,S-2009-2,2009,2,Championship,None,21,T-068,Crystal Palace,46,14,17,15,50,53,-3,49,-10
+8402,S-2009-2,2009,2,Championship,None,22,T-027,Sheffield Wednesday,46,11,14,21,49,69,-20,47,0
+8403,S-2009-2,2009,2,Championship,None,23,T-077,Plymouth Argyle,46,11,8,27,43,68,-25,41,0
+8404,S-2009-2,2009,2,Championship,None,24,T-117,Peterborough United,46,8,10,28,46,80,-34,34,0
+8453,S-2010-1,2010,1,Premier League,None,1,T-022,Manchester United,38,23,11,4,78,37,41,80,0
+8454,S-2010-1,2010,1,Premier League,None,2,T-051,Chelsea,38,21,8,9,69,33,36,71,0
+8455,S-2010-1,2010,1,Premier League,None,3,T-021,Manchester City,38,21,8,9,60,33,27,71,0
+8456,S-2010-1,2010,1,Premier League,None,4,T-029,Arsenal,38,19,11,8,72,43,29,68,0
+8457,S-2010-1,2010,1,Premier League,None,5,T-058,Tottenham Hotspur,38,16,14,8,55,46,9,62,0
+8458,S-2010-1,2010,1,Premier League,None,6,T-030,Liverpool,38,17,7,14,59,44,15,58,0
+8459,S-2010-1,2010,1,Premier League,None,7,T-007,Everton,38,13,15,10,51,45,6,54,0
+8460,S-2010-1,2010,1,Premier League,None,8,T-055,Fulham,38,11,16,11,49,43,6,49,0
+8461,S-2010-1,2010,1,Premier League,None,9,T-002,Aston Villa,38,12,12,14,48,59,-11,48,0
+8462,S-2010-1,2010,1,Premier League,None,10,T-013,Sunderland,38,12,11,15,45,56,-11,47,0
+8463,S-2010-1,2010,1,Premier League,None,11,T-011,West Bromwich Albion,38,12,11,15,56,71,-15,47,0
+8464,S-2010-1,2010,1,Premier League,None,12,T-032,Newcastle United,38,11,13,14,56,57,-1,46,0
+8465,S-2010-1,2010,1,Premier League,None,13,T-010,Stoke City,38,13,7,18,46,48,-2,46,0
+8466,S-2010-1,2010,1,Premier League,None,14,T-004,Bolton Wanderers,38,12,10,16,52,56,-4,46,0
+8467,S-2010-1,2010,1,Premier League,None,15,T-003,Blackburn Rovers,38,11,10,17,46,59,-13,43,0
+8468,S-2010-1,2010,1,Premier League,None,16,T-122,Wigan Athletic,38,9,15,14,40,61,-21,42,0
+8469,S-2010-1,2010,1,Premier League,None,17,T-012,Wolverhampton Wanderers,38,11,7,20,46,66,-20,40,0
+8470,S-2010-1,2010,1,Premier League,None,18,T-015,Birmingham City,38,8,15,15,37,58,-21,39,0
+8471,S-2010-1,2010,1,Premier League,None,19,T-038,Blackpool,38,10,9,19,55,78,-23,39,0
+8472,S-2010-1,2010,1,Premier League,None,20,T-063,West Ham United,38,7,12,19,43,70,-27,33,0
+8473,S-2010-2,2010,2,Championship,None,1,T-079,Queens Park Rangers,46,24,16,6,71,32,39,88,0
+8474,S-2010-2,2010,2,Championship,None,2,T-076,Norwich City,46,23,15,8,83,58,25,84,0
+8475,S-2010-2,2010,2,Championship,None,3,T-083,Swansea City,46,24,8,14,69,42,27,80,0
+8476,S-2010-2,2010,2,Championship,None,4,T-067,Cardiff City,46,23,11,12,76,54,22,80,0
+8477,S-2010-2,2010,2,Championship,None,5,T-080,Reading,46,20,17,9,77,51,26,77,0
+8478,S-2010-2,2010,2,Championship,None,6,T-024,Nottingham Forest,46,20,15,11,69,50,19,75,0
+8479,S-2010-2,2010,2,Championship,None,7,T-071,Leeds United,46,19,15,12,81,70,11,72,0
+8480,S-2010-2,2010,2,Championship,None,8,T-005,Burnley,46,18,14,14,65,61,4,68,0
+8481,S-2010-2,2010,2,Championship,None,9,T-073,Millwall,46,18,13,15,62,48,14,67,0
+8482,S-2010-2,2010,2,Championship,None,10,T-036,Leicester City,46,19,10,17,76,71,5,67,0
+8483,S-2010-2,2010,2,Championship,None,11,T-052,Hull City,46,16,17,13,52,51,1,65,0
+8484,S-2010-2,2010,2,Championship,None,12,T-045,Middlesbrough,46,17,11,18,68,68,0,62,0
+8485,S-2010-2,2010,2,Championship,None,13,T-112,Ipswich Town,46,18,8,20,62,68,-6,62,0
+8486,S-2010-2,2010,2,Championship,None,14,T-085,Watford,46,16,13,17,77,71,6,61,0
+8487,S-2010-2,2010,2,Championship,None,15,T-047,Bristol City,46,17,9,20,62,65,-3,60,0
+8488,S-2010-2,2010,2,Championship,None,16,T-078,Portsmouth,46,15,13,18,53,60,-7,58,0
+8489,S-2010-2,2010,2,Championship,None,17,T-041,Barnsley,46,14,14,18,55,66,-11,56,0
+8490,S-2010-2,2010,2,Championship,None,18,T-060,Coventry City,46,14,13,19,54,58,-4,55,0
+8491,S-2010-2,2010,2,Championship,None,19,T-006,Derby County,46,13,10,23,58,71,-13,49,0
+8492,S-2010-2,2010,2,Championship,None,20,T-068,Crystal Palace,46,12,12,22,44,69,-25,48,0
+8493,S-2010-2,2010,2,Championship,None,21,T-049,Doncaster Rovers,46,11,15,20,55,81,-26,48,0
+8494,S-2010-2,2010,2,Championship,None,22,T-009,Preston North End,46,10,12,24,54,79,-25,42,0
+8495,S-2010-2,2010,2,Championship,None,23,T-026,Sheffield United,46,11,9,26,44,79,-35,42,0
+8496,S-2010-2,2010,2,Championship,None,24,T-114,Scunthorpe United,46,12,6,28,43,87,-44,42,0
+8545,S-2011-1,2011,1,Premier League,None,1,T-021,Manchester City,38,28,5,5,93,29,64,89,0
+8546,S-2011-1,2011,1,Premier League,None,2,T-022,Manchester United,38,28,5,5,89,33,56,89,0
+8547,S-2011-1,2011,1,Premier League,None,3,T-029,Arsenal,38,21,7,10,74,49,25,70,0
+8548,S-2011-1,2011,1,Premier League,None,4,T-058,Tottenham Hotspur,38,20,9,9,66,41,25,69,0
+8549,S-2011-1,2011,1,Premier League,None,5,T-032,Newcastle United,38,19,8,11,56,51,5,65,0
+8550,S-2011-1,2011,1,Premier League,None,6,T-051,Chelsea,38,18,10,10,65,46,19,64,0
+8551,S-2011-1,2011,1,Premier League,None,7,T-007,Everton,38,15,11,12,50,40,10,56,0
+8552,S-2011-1,2011,1,Premier League,None,8,T-030,Liverpool,38,14,10,14,47,40,7,52,0
+8553,S-2011-1,2011,1,Premier League,None,9,T-055,Fulham,38,14,10,14,48,51,-3,52,0
+8554,S-2011-1,2011,1,Premier League,None,10,T-011,West Bromwich Albion,38,13,8,17,45,52,-7,47,0
+8555,S-2011-1,2011,1,Premier League,None,11,T-083,Swansea City,38,12,11,15,44,51,-7,47,0
+8556,S-2011-1,2011,1,Premier League,None,12,T-076,Norwich City,38,12,11,15,52,66,-14,47,0
+8557,S-2011-1,2011,1,Premier League,None,13,T-013,Sunderland,38,11,12,15,45,46,-1,45,0
+8558,S-2011-1,2011,1,Premier League,None,14,T-010,Stoke City,38,11,12,15,36,53,-17,45,0
+8559,S-2011-1,2011,1,Premier League,None,15,T-122,Wigan Athletic,38,11,10,17,42,62,-20,43,0
+8560,S-2011-1,2011,1,Premier League,None,16,T-002,Aston Villa,38,7,17,14,37,53,-16,38,0
+8561,S-2011-1,2011,1,Premier League,None,17,T-079,Queens Park Rangers,38,10,7,21,43,66,-23,37,0
+8562,S-2011-1,2011,1,Premier League,None,18,T-004,Bolton Wanderers,38,10,6,22,46,77,-31,36,0
+8563,S-2011-1,2011,1,Premier League,None,19,T-003,Blackburn Rovers,38,8,7,23,48,78,-30,31,0
+8564,S-2011-1,2011,1,Premier League,None,20,T-012,Wolverhampton Wanderers,38,5,10,23,40,82,-42,25,0
+8565,S-2011-2,2011,2,Championship,None,1,T-080,Reading,46,27,8,11,69,41,28,89,0
+8566,S-2011-2,2011,2,Championship,None,2,T-081,Southampton,46,26,10,10,85,46,39,88,0
+8567,S-2011-2,2011,2,Championship,None,3,T-063,West Ham United,46,24,14,8,81,48,33,86,0
+8568,S-2011-2,2011,2,Championship,None,4,T-015,Birmingham City,46,20,16,10,78,51,27,76,0
+8569,S-2011-2,2011,2,Championship,None,5,T-038,Blackpool,46,20,15,11,79,59,20,75,0
+8570,S-2011-2,2011,2,Championship,None,6,T-067,Cardiff City,46,19,18,9,66,53,13,75,0
+8571,S-2011-2,2011,2,Championship,None,7,T-045,Middlesbrough,46,18,16,12,52,51,1,70,0
+8572,S-2011-2,2011,2,Championship,None,8,T-052,Hull City,46,19,11,16,47,44,3,68,0
+8573,S-2011-2,2011,2,Championship,None,9,T-036,Leicester City,46,18,12,16,66,55,11,66,0
+8574,S-2011-2,2011,2,Championship,None,10,T-065,Brighton & Hove Albion,46,17,15,14,52,52,0,66,0
+8575,S-2011-2,2011,2,Championship,None,11,T-085,Watford,46,16,16,14,56,64,-8,64,0
+8576,S-2011-2,2011,2,Championship,None,12,T-006,Derby County,46,18,10,18,50,58,-8,64,0
+8577,S-2011-2,2011,2,Championship,None,13,T-005,Burnley,46,17,11,18,61,58,3,62,0
+8578,S-2011-2,2011,2,Championship,None,14,T-071,Leeds United,46,17,10,19,65,68,-3,61,0
+8579,S-2011-2,2011,2,Championship,None,15,T-112,Ipswich Town,46,17,10,19,69,77,-8,61,0
+8580,S-2011-2,2011,2,Championship,None,16,T-073,Millwall,46,15,12,19,55,57,-2,57,0
+8581,S-2011-2,2011,2,Championship,None,17,T-068,Crystal Palace,46,13,17,16,46,51,-5,56,0
+8582,S-2011-2,2011,2,Championship,None,18,T-117,Peterborough United,46,13,11,22,67,77,-10,50,0
+8583,S-2011-2,2011,2,Championship,None,19,T-024,Nottingham Forest,46,14,8,24,48,63,-15,50,0
+8584,S-2011-2,2011,2,Championship,None,20,T-047,Bristol City,46,12,13,21,44,68,-24,49,0
+8585,S-2011-2,2011,2,Championship,None,21,T-041,Barnsley,46,13,9,24,49,74,-25,48,0
+8586,S-2011-2,2011,2,Championship,None,22,T-078,Portsmouth,46,13,11,22,50,59,-9,40,-10
+8587,S-2011-2,2011,2,Championship,None,23,T-060,Coventry City,46,9,13,24,41,65,-24,40,0
+8588,S-2011-2,2011,2,Championship,None,24,T-049,Doncaster Rovers,46,8,12,26,43,80,-37,36,0
+8637,S-2012-1,2012,1,Premier League,None,1,T-022,Manchester United,38,28,5,5,86,43,43,89,0
+8638,S-2012-1,2012,1,Premier League,None,2,T-021,Manchester City,38,23,9,6,66,34,32,78,0
+8639,S-2012-1,2012,1,Premier League,None,3,T-051,Chelsea,38,22,9,7,75,39,36,75,0
+8640,S-2012-1,2012,1,Premier League,None,4,T-029,Arsenal,38,21,10,7,72,37,35,73,0
+8641,S-2012-1,2012,1,Premier League,None,5,T-058,Tottenham Hotspur,38,21,9,8,66,46,20,72,0
+8642,S-2012-1,2012,1,Premier League,None,6,T-007,Everton,38,16,15,7,55,40,15,63,0
+8643,S-2012-1,2012,1,Premier League,None,7,T-030,Liverpool,38,16,13,9,71,43,28,61,0
+8644,S-2012-1,2012,1,Premier League,None,8,T-011,West Bromwich Albion,38,14,7,17,53,57,-4,49,0
+8645,S-2012-1,2012,1,Premier League,None,9,T-083,Swansea City,38,11,13,14,47,51,-4,46,0
+8646,S-2012-1,2012,1,Premier League,None,10,T-063,West Ham United,38,12,10,16,45,53,-8,46,0
+8647,S-2012-1,2012,1,Premier League,None,11,T-076,Norwich City,38,10,14,14,41,58,-17,44,0
+8648,S-2012-1,2012,1,Premier League,None,12,T-055,Fulham,38,11,10,17,50,60,-10,43,0
+8649,S-2012-1,2012,1,Premier League,None,13,T-010,Stoke City,38,9,15,14,34,45,-11,42,0
+8650,S-2012-1,2012,1,Premier League,None,14,T-081,Southampton,38,9,14,15,49,60,-11,41,0
+8651,S-2012-1,2012,1,Premier League,None,15,T-002,Aston Villa,38,10,11,17,47,69,-22,41,0
+8652,S-2012-1,2012,1,Premier League,None,16,T-032,Newcastle United,38,11,8,19,45,68,-23,41,0
+8653,S-2012-1,2012,1,Premier League,None,17,T-013,Sunderland,38,9,12,17,41,54,-13,39,0
+8654,S-2012-1,2012,1,Premier League,None,18,T-122,Wigan Athletic,38,9,9,20,47,73,-26,36,0
+8655,S-2012-1,2012,1,Premier League,None,19,T-080,Reading,38,6,10,22,43,73,-30,28,0
+8656,S-2012-1,2012,1,Premier League,None,20,T-079,Queens Park Rangers,38,4,13,21,30,60,-30,25,0
+8657,S-2012-2,2012,2,Championship,None,1,T-067,Cardiff City,46,25,12,9,72,45,27,87,0
+8658,S-2012-2,2012,2,Championship,None,2,T-052,Hull City,46,24,7,15,61,52,9,79,0
+8659,S-2012-2,2012,2,Championship,None,3,T-085,Watford,46,23,8,15,85,58,27,77,0
+8660,S-2012-2,2012,2,Championship,None,4,T-065,Brighton & Hove Albion,46,19,18,9,69,43,26,75,0
+8661,S-2012-2,2012,2,Championship,None,5,T-068,Crystal Palace,46,19,15,12,73,62,11,72,0
+8662,S-2012-2,2012,2,Championship,None,6,T-036,Leicester City,46,19,11,16,71,48,23,68,0
+8663,S-2012-2,2012,2,Championship,None,7,T-004,Bolton Wanderers,46,18,14,14,69,61,8,68,0
+8664,S-2012-2,2012,2,Championship,None,8,T-024,Nottingham Forest,46,17,16,13,63,59,4,67,0
+8665,S-2012-2,2012,2,Championship,None,9,T-090,Charlton Athletic,46,17,14,15,65,59,6,65,0
+8666,S-2012-2,2012,2,Championship,None,10,T-006,Derby County,46,16,13,17,65,62,3,61,0
+8667,S-2012-2,2012,2,Championship,None,11,T-005,Burnley,46,16,13,17,62,60,2,61,0
+8668,S-2012-2,2012,2,Championship,None,12,T-015,Birmingham City,46,15,16,15,63,69,-6,61,0
+8669,S-2012-2,2012,2,Championship,None,13,T-071,Leeds United,46,17,10,19,57,66,-9,61,0
+8670,S-2012-2,2012,2,Championship,None,14,T-112,Ipswich Town,46,16,12,18,48,61,-13,60,0
+8671,S-2012-2,2012,2,Championship,None,15,T-038,Blackpool,46,14,17,15,62,63,-1,59,0
+8672,S-2012-2,2012,2,Championship,None,16,T-045,Middlesbrough,46,18,5,23,61,70,-9,59,0
+8673,S-2012-2,2012,2,Championship,None,17,T-003,Blackburn Rovers,46,14,16,16,55,62,-7,58,0
+8674,S-2012-2,2012,2,Championship,None,18,T-027,Sheffield Wednesday,46,16,10,20,53,61,-8,58,0
+8675,S-2012-2,2012,2,Championship,None,19,T-059,Huddersfield Town,46,15,13,18,53,73,-20,58,0
+8676,S-2012-2,2012,2,Championship,None,20,T-073,Millwall,46,15,11,20,51,62,-11,56,0
+8677,S-2012-2,2012,2,Championship,None,21,T-041,Barnsley,46,14,13,19,56,70,-14,55,0
+8678,S-2012-2,2012,2,Championship,None,22,T-117,Peterborough United,46,15,9,22,66,75,-9,54,0
+8679,S-2012-2,2012,2,Championship,None,23,T-012,Wolverhampton Wanderers,46,14,9,23,55,69,-14,51,0
+8680,S-2012-2,2012,2,Championship,None,24,T-047,Bristol City,46,11,8,27,59,84,-25,41,0
+8729,S-2013-1,2013,1,Premier League,None,1,T-021,Manchester City,38,27,5,6,102,37,65,86,0
+8730,S-2013-1,2013,1,Premier League,None,2,T-030,Liverpool,38,26,6,6,101,50,51,84,0
+8731,S-2013-1,2013,1,Premier League,None,3,T-051,Chelsea,38,25,7,6,71,27,44,82,0
+8732,S-2013-1,2013,1,Premier League,None,4,T-029,Arsenal,38,24,7,7,68,41,27,79,0
+8733,S-2013-1,2013,1,Premier League,None,5,T-007,Everton,38,21,9,8,61,39,22,72,0
+8734,S-2013-1,2013,1,Premier League,None,6,T-058,Tottenham Hotspur,38,21,6,11,55,51,4,69,0
+8735,S-2013-1,2013,1,Premier League,None,7,T-022,Manchester United,38,19,7,12,64,43,21,64,0
+8736,S-2013-1,2013,1,Premier League,None,8,T-081,Southampton,38,15,11,12,54,46,8,56,0
+8737,S-2013-1,2013,1,Premier League,None,9,T-010,Stoke City,38,13,11,14,45,52,-7,50,0
+8738,S-2013-1,2013,1,Premier League,None,10,T-032,Newcastle United,38,15,4,19,43,59,-16,49,0
+8739,S-2013-1,2013,1,Premier League,None,11,T-068,Crystal Palace,38,13,6,19,33,48,-15,45,0
+8740,S-2013-1,2013,1,Premier League,None,12,T-083,Swansea City,38,11,9,18,54,54,0,42,0
+8741,S-2013-1,2013,1,Premier League,None,13,T-063,West Ham United,38,11,7,20,40,51,-11,40,0
+8742,S-2013-1,2013,1,Premier League,None,14,T-013,Sunderland,38,10,8,20,41,60,-19,38,0
+8743,S-2013-1,2013,1,Premier League,None,15,T-002,Aston Villa,38,10,8,20,39,61,-22,38,0
+8744,S-2013-1,2013,1,Premier League,None,16,T-052,Hull City,38,10,7,21,38,53,-15,37,0
+8745,S-2013-1,2013,1,Premier League,None,17,T-011,West Bromwich Albion,38,7,15,16,43,59,-16,36,0
+8746,S-2013-1,2013,1,Premier League,None,18,T-076,Norwich City,38,8,9,21,28,62,-34,33,0
+8747,S-2013-1,2013,1,Premier League,None,19,T-055,Fulham,38,9,5,24,40,85,-45,32,0
+8748,S-2013-1,2013,1,Premier League,None,20,T-067,Cardiff City,38,7,9,22,32,74,-42,30,0
+8749,S-2013-2,2013,2,Championship,None,1,T-036,Leicester City,46,31,9,6,83,43,40,102,0
+8750,S-2013-2,2013,2,Championship,None,2,T-005,Burnley,46,26,15,5,72,37,35,93,0
+8751,S-2013-2,2013,2,Championship,None,3,T-006,Derby County,46,25,10,11,84,52,32,85,0
+8752,S-2013-2,2013,2,Championship,None,4,T-079,Queens Park Rangers,46,23,11,12,60,44,16,80,0
+8753,S-2013-2,2013,2,Championship,None,5,T-122,Wigan Athletic,46,21,10,15,61,48,13,73,0
+8754,S-2013-2,2013,2,Championship,None,6,T-065,Brighton & Hove Albion,46,19,15,12,55,40,15,72,0
+8755,S-2013-2,2013,2,Championship,None,7,T-080,Reading,46,19,14,13,70,56,14,71,0
+8756,S-2013-2,2013,2,Championship,None,8,T-003,Blackburn Rovers,46,18,16,12,70,62,8,70,0
+8757,S-2013-2,2013,2,Championship,None,9,T-112,Ipswich Town,46,18,14,14,60,54,6,68,0
+8758,S-2013-2,2013,2,Championship,None,10,T-102,Bournemouth,46,18,12,16,67,66,1,66,0
+8759,S-2013-2,2013,2,Championship,None,11,T-024,Nottingham Forest,46,16,17,13,67,64,3,65,0
+8760,S-2013-2,2013,2,Championship,None,12,T-045,Middlesbrough,46,16,16,14,62,50,12,64,0
+8761,S-2013-2,2013,2,Championship,None,13,T-085,Watford,46,15,15,16,74,64,10,60,0
+8762,S-2013-2,2013,2,Championship,None,14,T-004,Bolton Wanderers,46,14,17,15,59,60,-1,59,0
+8763,S-2013-2,2013,2,Championship,None,15,T-071,Leeds United,46,16,9,21,59,67,-8,57,0
+8764,S-2013-2,2013,2,Championship,None,16,T-027,Sheffield Wednesday,46,13,14,19,63,65,-2,53,0
+8765,S-2013-2,2013,2,Championship,None,17,T-059,Huddersfield Town,46,14,11,21,58,65,-7,53,0
+8766,S-2013-2,2013,2,Championship,None,18,T-090,Charlton Athletic,46,13,12,21,41,61,-20,51,0
+8767,S-2013-2,2013,2,Championship,None,19,T-073,Millwall,46,11,15,20,46,74,-28,48,0
+8768,S-2013-2,2013,2,Championship,None,20,T-038,Blackpool,46,11,13,22,38,66,-28,46,0
+8769,S-2013-2,2013,2,Championship,None,21,T-015,Birmingham City,46,11,11,24,58,74,-16,44,0
+8770,S-2013-2,2013,2,Championship,None,22,T-049,Doncaster Rovers,46,11,11,24,39,70,-31,44,0
+8771,S-2013-2,2013,2,Championship,None,23,T-041,Barnsley,46,9,12,25,44,77,-33,39,0
+8772,S-2013-2,2013,2,Championship,None,24,T-132,Yeovil Town,46,8,13,25,44,75,-31,37,0
+8821,S-2014-1,2014,1,Premier League,None,1,T-051,Chelsea,38,26,9,3,73,32,41,87,0
+8822,S-2014-1,2014,1,Premier League,None,2,T-021,Manchester City,38,24,7,7,83,38,45,79,0
+8823,S-2014-1,2014,1,Premier League,None,3,T-029,Arsenal,38,22,9,7,71,36,35,75,0
+8824,S-2014-1,2014,1,Premier League,None,4,T-022,Manchester United,38,20,10,8,62,37,25,70,0
+8825,S-2014-1,2014,1,Premier League,None,5,T-058,Tottenham Hotspur,38,19,7,12,58,53,5,64,0
+8826,S-2014-1,2014,1,Premier League,None,6,T-030,Liverpool,38,18,8,12,52,48,4,62,0
+8827,S-2014-1,2014,1,Premier League,None,7,T-081,Southampton,38,18,6,14,54,33,21,60,0
+8828,S-2014-1,2014,1,Premier League,None,8,T-083,Swansea City,38,16,8,14,46,49,-3,56,0
+8829,S-2014-1,2014,1,Premier League,None,9,T-010,Stoke City,38,15,9,14,48,45,3,54,0
+8830,S-2014-1,2014,1,Premier League,None,10,T-068,Crystal Palace,38,13,9,16,47,51,-4,48,0
+8831,S-2014-1,2014,1,Premier League,None,11,T-007,Everton,38,12,11,15,48,50,-2,47,0
+8832,S-2014-1,2014,1,Premier League,None,12,T-063,West Ham United,38,12,11,15,44,47,-3,47,0
+8833,S-2014-1,2014,1,Premier League,None,13,T-011,West Bromwich Albion,38,11,11,16,38,51,-13,44,0
+8834,S-2014-1,2014,1,Premier League,None,14,T-036,Leicester City,38,11,8,19,46,55,-9,41,0
+8835,S-2014-1,2014,1,Premier League,None,15,T-032,Newcastle United,38,10,9,19,40,63,-23,39,0
+8836,S-2014-1,2014,1,Premier League,None,16,T-013,Sunderland,38,7,17,14,31,53,-22,38,0
+8837,S-2014-1,2014,1,Premier League,None,17,T-002,Aston Villa,38,10,8,20,31,57,-26,38,0
+8838,S-2014-1,2014,1,Premier League,None,18,T-052,Hull City,38,8,11,19,33,51,-18,35,0
+8839,S-2014-1,2014,1,Premier League,None,19,T-005,Burnley,38,7,12,19,28,53,-25,33,0
+8840,S-2014-1,2014,1,Premier League,None,20,T-079,Queens Park Rangers,38,8,6,24,42,73,-31,30,0
+8841,S-2014-2,2014,2,Championship,None,1,T-102,Bournemouth,46,26,12,8,98,45,53,90,0
+8842,S-2014-2,2014,2,Championship,None,2,T-085,Watford,46,27,8,11,91,50,41,89,0
+8843,S-2014-2,2014,2,Championship,None,3,T-076,Norwich City,46,25,11,10,88,48,40,86,0
+8844,S-2014-2,2014,2,Championship,None,4,T-045,Middlesbrough,46,25,10,11,68,37,31,85,0
+8845,S-2014-2,2014,2,Championship,None,5,T-064,Brentford,46,23,9,14,78,59,19,78,0
+8846,S-2014-2,2014,2,Championship,None,6,T-112,Ipswich Town,46,22,12,12,72,54,18,78,0
+8847,S-2014-2,2014,2,Championship,None,7,T-012,Wolverhampton Wanderers,46,22,12,12,70,56,14,78,0
+8848,S-2014-2,2014,2,Championship,None,8,T-006,Derby County,46,21,14,11,85,56,29,77,0
+8849,S-2014-2,2014,2,Championship,None,9,T-003,Blackburn Rovers,46,17,16,13,66,59,7,67,0
+8850,S-2014-2,2014,2,Championship,None,10,T-015,Birmingham City,46,16,15,15,54,64,-10,63,0
+8851,S-2014-2,2014,2,Championship,None,11,T-067,Cardiff City,46,16,14,16,57,61,-4,62,0
+8852,S-2014-2,2014,2,Championship,None,12,T-090,Charlton Athletic,46,14,18,14,54,60,-6,60,0
+8853,S-2014-2,2014,2,Championship,None,13,T-027,Sheffield Wednesday,46,14,18,14,43,49,-6,60,0
+8854,S-2014-2,2014,2,Championship,None,14,T-024,Nottingham Forest,46,15,14,17,71,69,2,59,0
+8855,S-2014-2,2014,2,Championship,None,15,T-071,Leeds United,46,15,11,20,50,61,-11,56,0
+8856,S-2014-2,2014,2,Championship,None,16,T-059,Huddersfield Town,46,13,16,17,58,75,-17,55,0
+8857,S-2014-2,2014,2,Championship,None,17,T-055,Fulham,46,14,10,22,62,83,-21,52,0
+8858,S-2014-2,2014,2,Championship,None,18,T-004,Bolton Wanderers,46,13,12,21,54,67,-13,51,0
+8859,S-2014-2,2014,2,Championship,None,19,T-080,Reading,46,13,11,22,48,69,-21,50,0
+8860,S-2014-2,2014,2,Championship,None,20,T-065,Brighton & Hove Albion,46,10,17,19,44,54,-10,47,0
+8861,S-2014-2,2014,2,Championship,None,21,T-104,Rotherham United,46,11,16,19,46,67,-21,46,-3
+8862,S-2014-2,2014,2,Championship,None,22,T-073,Millwall,46,9,14,23,42,76,-34,41,0
+8863,S-2014-2,2014,2,Championship,None,23,T-122,Wigan Athletic,46,9,12,25,39,64,-25,39,0
+8864,S-2014-2,2014,2,Championship,None,24,T-038,Blackpool,46,4,14,28,36,91,-55,26,0
+8913,S-2015-1,2015,1,Premier League,None,1,T-036,Leicester City,38,23,12,3,68,36,32,81,0
+8914,S-2015-1,2015,1,Premier League,None,2,T-029,Arsenal,38,20,11,7,65,36,29,71,0
+8915,S-2015-1,2015,1,Premier League,None,3,T-058,Tottenham Hotspur,38,19,13,6,69,35,34,70,0
+8916,S-2015-1,2015,1,Premier League,None,4,T-021,Manchester City,38,19,9,10,71,41,30,66,0
+8917,S-2015-1,2015,1,Premier League,None,5,T-022,Manchester United,38,19,9,10,49,35,14,66,0
+8918,S-2015-1,2015,1,Premier League,None,6,T-081,Southampton,38,18,9,11,59,41,18,63,0
+8919,S-2015-1,2015,1,Premier League,None,7,T-063,West Ham United,38,16,14,8,65,51,14,62,0
+8920,S-2015-1,2015,1,Premier League,None,8,T-030,Liverpool,38,16,12,10,63,50,13,60,0
+8921,S-2015-1,2015,1,Premier League,None,9,T-010,Stoke City,38,14,9,15,41,55,-14,51,0
+8922,S-2015-1,2015,1,Premier League,None,10,T-051,Chelsea,38,12,14,12,59,53,6,50,0
+8923,S-2015-1,2015,1,Premier League,None,11,T-007,Everton,38,11,14,13,59,55,4,47,0
+8924,S-2015-1,2015,1,Premier League,None,12,T-083,Swansea City,38,12,11,15,42,52,-10,47,0
+8925,S-2015-1,2015,1,Premier League,None,13,T-085,Watford,38,12,9,17,40,50,-10,45,0
+8926,S-2015-1,2015,1,Premier League,None,14,T-011,West Bromwich Albion,38,10,13,15,34,48,-14,43,0
+8927,S-2015-1,2015,1,Premier League,None,15,T-068,Crystal Palace,38,11,9,18,39,51,-12,42,0
+8928,S-2015-1,2015,1,Premier League,None,16,T-102,Bournemouth,38,11,9,18,45,67,-22,42,0
+8929,S-2015-1,2015,1,Premier League,None,17,T-013,Sunderland,38,9,12,17,48,62,-14,39,0
+8930,S-2015-1,2015,1,Premier League,None,18,T-032,Newcastle United,38,9,10,19,44,65,-21,37,0
+8931,S-2015-1,2015,1,Premier League,None,19,T-076,Norwich City,38,9,7,22,39,67,-28,34,0
+8932,S-2015-1,2015,1,Premier League,None,20,T-002,Aston Villa,38,3,8,27,27,76,-49,17,0
+8933,S-2015-2,2015,2,Championship,None,1,T-005,Burnley,46,26,15,5,72,35,37,93,0
+8934,S-2015-2,2015,2,Championship,None,2,T-045,Middlesbrough,46,26,11,9,63,31,32,89,0
+8935,S-2015-2,2015,2,Championship,None,3,T-065,Brighton & Hove Albion,46,24,17,5,72,42,30,89,0
+8936,S-2015-2,2015,2,Championship,None,4,T-052,Hull City,46,24,11,11,69,35,34,83,0
+8937,S-2015-2,2015,2,Championship,None,5,T-006,Derby County,46,21,15,10,66,43,23,78,0
+8938,S-2015-2,2015,2,Championship,None,6,T-027,Sheffield Wednesday,46,19,17,10,66,45,21,74,0
+8939,S-2015-2,2015,2,Championship,None,7,T-112,Ipswich Town,46,18,15,13,53,51,2,69,0
+8940,S-2015-2,2015,2,Championship,None,8,T-067,Cardiff City,46,17,17,12,56,51,5,68,0
+8941,S-2015-2,2015,2,Championship,None,9,T-064,Brentford,46,19,8,19,72,67,5,65,0
+8942,S-2015-2,2015,2,Championship,None,10,T-015,Birmingham City,46,16,15,15,53,49,4,63,0
+8943,S-2015-2,2015,2,Championship,None,11,T-009,Preston North End,46,15,17,14,45,45,0,62,0
+8944,S-2015-2,2015,2,Championship,None,12,T-079,Queens Park Rangers,46,14,18,14,54,54,0,60,0
+8945,S-2015-2,2015,2,Championship,None,13,T-071,Leeds United,46,14,17,15,50,58,-8,59,0
+8946,S-2015-2,2015,2,Championship,None,14,T-012,Wolverhampton Wanderers,46,14,16,16,53,58,-5,58,0
+8947,S-2015-2,2015,2,Championship,None,15,T-003,Blackburn Rovers,46,13,16,17,46,46,0,55,0
+8948,S-2015-2,2015,2,Championship,None,16,T-024,Nottingham Forest,46,13,16,17,43,47,-4,55,0
+8949,S-2015-2,2015,2,Championship,None,17,T-080,Reading,46,13,13,20,52,59,-7,52,0
+8950,S-2015-2,2015,2,Championship,None,18,T-047,Bristol City,46,13,13,20,54,71,-17,52,0
+8951,S-2015-2,2015,2,Championship,None,19,T-059,Huddersfield Town,46,13,12,21,59,70,-11,51,0
+8952,S-2015-2,2015,2,Championship,None,20,T-055,Fulham,46,12,15,19,66,79,-13,51,0
+8953,S-2015-2,2015,2,Championship,None,21,T-104,Rotherham United,46,13,10,23,53,71,-18,49,0
+8954,S-2015-2,2015,2,Championship,None,22,T-090,Charlton Athletic,46,9,13,24,40,80,-40,40,0
+8955,S-2015-2,2015,2,Championship,None,23,T-133,Milton Keynes Dons,46,9,12,25,39,69,-30,39,0
+8956,S-2015-2,2015,2,Championship,None,24,T-004,Bolton Wanderers,46,5,15,26,41,81,-40,30,0
+9005,S-2016-1,2016,1,Premier League,None,1,T-051,Chelsea,38,30,3,5,85,33,52,93,0
+9006,S-2016-1,2016,1,Premier League,None,2,T-058,Tottenham Hotspur,38,26,8,4,86,26,60,86,0
+9007,S-2016-1,2016,1,Premier League,None,3,T-021,Manchester City,38,23,9,6,80,39,41,78,0
+9008,S-2016-1,2016,1,Premier League,None,4,T-030,Liverpool,38,22,10,6,78,42,36,76,0
+9009,S-2016-1,2016,1,Premier League,None,5,T-029,Arsenal,38,23,6,9,77,44,33,75,0
+9010,S-2016-1,2016,1,Premier League,None,6,T-022,Manchester United,38,18,15,5,54,29,25,69,0
+9011,S-2016-1,2016,1,Premier League,None,7,T-007,Everton,38,17,10,11,62,44,18,61,0
+9012,S-2016-1,2016,1,Premier League,None,8,T-081,Southampton,38,12,10,16,41,48,-7,46,0
+9013,S-2016-1,2016,1,Premier League,None,9,T-102,Bournemouth,38,12,10,16,55,67,-12,46,0
+9014,S-2016-1,2016,1,Premier League,None,10,T-011,West Bromwich Albion,38,12,9,17,43,51,-8,45,0
+9015,S-2016-1,2016,1,Premier League,None,11,T-063,West Ham United,38,12,9,17,47,64,-17,45,0
+9016,S-2016-1,2016,1,Premier League,None,12,T-036,Leicester City,38,12,8,18,48,63,-15,44,0
+9017,S-2016-1,2016,1,Premier League,None,13,T-010,Stoke City,38,11,11,16,41,56,-15,44,0
+9018,S-2016-1,2016,1,Premier League,None,14,T-068,Crystal Palace,38,12,5,21,50,63,-13,41,0
+9019,S-2016-1,2016,1,Premier League,None,15,T-083,Swansea City,38,12,5,21,45,70,-25,41,0
+9020,S-2016-1,2016,1,Premier League,None,16,T-005,Burnley,38,11,7,20,39,55,-16,40,0
+9021,S-2016-1,2016,1,Premier League,None,17,T-085,Watford,38,11,7,20,40,68,-28,40,0
+9022,S-2016-1,2016,1,Premier League,None,18,T-052,Hull City,38,9,7,22,37,80,-43,34,0
+9023,S-2016-1,2016,1,Premier League,None,19,T-045,Middlesbrough,38,5,13,20,27,53,-26,28,0
+9024,S-2016-1,2016,1,Premier League,None,20,T-013,Sunderland,38,6,6,26,29,69,-40,24,0
+9025,S-2016-2,2016,2,Championship,None,1,T-032,Newcastle United,46,29,7,10,85,40,45,94,0
+9026,S-2016-2,2016,2,Championship,None,2,T-065,Brighton & Hove Albion,46,28,9,9,74,40,34,93,0
+9027,S-2016-2,2016,2,Championship,None,3,T-080,Reading,46,26,7,13,68,64,4,85,0
+9028,S-2016-2,2016,2,Championship,None,4,T-027,Sheffield Wednesday,46,24,9,13,60,45,15,81,0
+9029,S-2016-2,2016,2,Championship,None,5,T-059,Huddersfield Town,46,25,6,15,56,58,-2,81,0
+9030,S-2016-2,2016,2,Championship,None,6,T-055,Fulham,46,22,14,10,85,57,28,80,0
+9031,S-2016-2,2016,2,Championship,None,7,T-071,Leeds United,46,22,9,15,61,47,14,75,0
+9032,S-2016-2,2016,2,Championship,None,8,T-076,Norwich City,46,20,10,16,85,69,16,70,0
+9033,S-2016-2,2016,2,Championship,None,9,T-006,Derby County,46,18,13,15,54,50,4,67,0
+9034,S-2016-2,2016,2,Championship,None,10,T-064,Brentford,46,18,10,18,75,65,10,64,0
+9035,S-2016-2,2016,2,Championship,None,11,T-009,Preston North End,46,16,14,16,64,63,1,62,0
+9036,S-2016-2,2016,2,Championship,None,12,T-067,Cardiff City,46,17,11,18,60,61,-1,62,0
+9037,S-2016-2,2016,2,Championship,None,13,T-002,Aston Villa,46,16,14,16,47,48,-1,62,0
+9038,S-2016-2,2016,2,Championship,None,14,T-041,Barnsley,46,15,13,18,64,67,-3,58,0
+9039,S-2016-2,2016,2,Championship,None,15,T-012,Wolverhampton Wanderers,46,16,10,20,54,58,-4,58,0
+9040,S-2016-2,2016,2,Championship,None,16,T-112,Ipswich Town,46,13,16,17,48,58,-10,55,0
+9041,S-2016-2,2016,2,Championship,None,17,T-047,Bristol City,46,15,9,22,60,66,-6,54,0
+9042,S-2016-2,2016,2,Championship,None,18,T-079,Queens Park Rangers,46,15,8,23,52,66,-14,53,0
+9043,S-2016-2,2016,2,Championship,None,19,T-015,Birmingham City,46,13,14,19,45,64,-19,53,0
+9044,S-2016-2,2016,2,Championship,None,20,T-137,Burton Albion,46,13,13,20,49,63,-14,52,0
+9045,S-2016-2,2016,2,Championship,None,21,T-024,Nottingham Forest,46,14,9,23,62,72,-10,51,0
+9046,S-2016-2,2016,2,Championship,None,22,T-003,Blackburn Rovers,46,12,15,19,53,65,-12,51,0
+9047,S-2016-2,2016,2,Championship,None,23,T-122,Wigan Athletic,46,10,12,24,40,57,-17,42,0
+9048,S-2016-2,2016,2,Championship,None,24,T-104,Rotherham United,46,5,8,33,40,98,-58,23,0
+9097,S-2017-1,2017,1,Premier League,None,1,T-021,Manchester City,38,32,4,2,106,27,79,100,0
+9098,S-2017-1,2017,1,Premier League,None,2,T-022,Manchester United,38,25,6,7,68,28,40,81,0
+9099,S-2017-1,2017,1,Premier League,None,3,T-058,Tottenham Hotspur,38,23,8,7,74,36,38,77,0
+9100,S-2017-1,2017,1,Premier League,None,4,T-030,Liverpool,38,21,12,5,84,38,46,75,0
+9101,S-2017-1,2017,1,Premier League,None,5,T-051,Chelsea,38,21,7,10,62,38,24,70,0
+9102,S-2017-1,2017,1,Premier League,None,6,T-029,Arsenal,38,19,6,13,74,51,23,63,0
+9103,S-2017-1,2017,1,Premier League,None,7,T-005,Burnley,38,14,12,12,36,39,-3,54,0
+9104,S-2017-1,2017,1,Premier League,None,8,T-007,Everton,38,13,10,15,44,58,-14,49,0
+9105,S-2017-1,2017,1,Premier League,None,9,T-036,Leicester City,38,12,11,15,56,60,-4,47,0
+9106,S-2017-1,2017,1,Premier League,None,10,T-032,Newcastle United,38,12,8,18,39,47,-8,44,0
+9107,S-2017-1,2017,1,Premier League,None,11,T-068,Crystal Palace,38,11,11,16,45,55,-10,44,0
+9108,S-2017-1,2017,1,Premier League,None,12,T-102,Bournemouth,38,11,11,16,45,61,-16,44,0
+9109,S-2017-1,2017,1,Premier League,None,13,T-063,West Ham United,38,10,12,16,48,68,-20,42,0
+9110,S-2017-1,2017,1,Premier League,None,14,T-085,Watford,38,11,8,19,44,64,-20,41,0
+9111,S-2017-1,2017,1,Premier League,None,15,T-065,Brighton & Hove Albion,38,9,13,16,34,54,-20,40,0
+9112,S-2017-1,2017,1,Premier League,None,16,T-059,Huddersfield Town,38,9,10,19,28,58,-30,37,0
+9113,S-2017-1,2017,1,Premier League,None,17,T-081,Southampton,38,7,15,16,37,56,-19,36,0
+9114,S-2017-1,2017,1,Premier League,None,18,T-083,Swansea City,38,8,9,21,28,56,-28,33,0
+9115,S-2017-1,2017,1,Premier League,None,19,T-010,Stoke City,38,7,12,19,35,68,-33,33,0
+9116,S-2017-1,2017,1,Premier League,None,20,T-011,West Bromwich Albion,38,6,13,19,31,56,-25,31,0
+9117,S-2017-2,2017,2,Championship,None,1,T-012,Wolverhampton Wanderers,46,30,9,7,82,39,43,99,0
+9118,S-2017-2,2017,2,Championship,None,2,T-067,Cardiff City,46,27,9,10,69,39,30,90,0
+9119,S-2017-2,2017,2,Championship,None,3,T-055,Fulham,46,25,13,8,79,46,33,88,0
+9120,S-2017-2,2017,2,Championship,None,4,T-002,Aston Villa,46,24,11,11,72,42,30,83,0
+9121,S-2017-2,2017,2,Championship,None,5,T-045,Middlesbrough,46,22,10,14,67,45,22,76,0
+9122,S-2017-2,2017,2,Championship,None,6,T-006,Derby County,46,20,15,11,70,48,22,75,0
+9123,S-2017-2,2017,2,Championship,None,7,T-009,Preston North End,46,19,16,11,57,46,11,73,0
+9124,S-2017-2,2017,2,Championship,None,8,T-073,Millwall,46,19,15,12,56,45,11,72,0
+9125,S-2017-2,2017,2,Championship,None,9,T-064,Brentford,46,18,15,13,62,52,10,69,0
+9126,S-2017-2,2017,2,Championship,None,10,T-026,Sheffield United,46,20,9,17,62,55,7,69,0
+9127,S-2017-2,2017,2,Championship,None,11,T-047,Bristol City,46,17,16,13,67,58,9,67,0
+9128,S-2017-2,2017,2,Championship,None,12,T-112,Ipswich Town,46,17,9,20,57,60,-3,60,0
+9129,S-2017-2,2017,2,Championship,None,13,T-071,Leeds United,46,17,9,20,59,64,-5,60,0
+9130,S-2017-2,2017,2,Championship,None,14,T-076,Norwich City,46,15,15,16,49,60,-11,60,0
+9131,S-2017-2,2017,2,Championship,None,15,T-027,Sheffield Wednesday,46,14,15,17,59,60,-1,57,0
+9132,S-2017-2,2017,2,Championship,None,16,T-079,Queens Park Rangers,46,15,11,20,58,70,-12,56,0
+9133,S-2017-2,2017,2,Championship,None,17,T-024,Nottingham Forest,46,15,8,23,51,65,-14,53,0
+9134,S-2017-2,2017,2,Championship,None,18,T-052,Hull City,46,11,16,19,70,70,0,49,0
+9135,S-2017-2,2017,2,Championship,None,19,T-015,Birmingham City,46,13,7,26,38,68,-30,46,0
+9136,S-2017-2,2017,2,Championship,None,20,T-080,Reading,46,10,14,22,48,70,-22,44,0
+9137,S-2017-2,2017,2,Championship,None,21,T-004,Bolton Wanderers,46,10,13,23,39,74,-35,43,0
+9138,S-2017-2,2017,2,Championship,None,22,T-041,Barnsley,46,9,14,23,48,72,-24,41,0
+9139,S-2017-2,2017,2,Championship,None,23,T-137,Burton Albion,46,10,11,25,38,81,-43,41,0
+9140,S-2017-2,2017,2,Championship,None,24,T-013,Sunderland,46,7,16,23,52,80,-28,37,0
+9189,S-2018-1,2018,1,Premier League,None,1,T-021,Manchester City,38,32,2,4,95,23,72,98,0
+9190,S-2018-1,2018,1,Premier League,None,2,T-030,Liverpool,38,30,7,1,89,22,67,97,0
+9191,S-2018-1,2018,1,Premier League,None,3,T-051,Chelsea,38,21,9,8,63,39,24,72,0
+9192,S-2018-1,2018,1,Premier League,None,4,T-058,Tottenham Hotspur,38,23,2,13,67,39,28,71,0
+9193,S-2018-1,2018,1,Premier League,None,5,T-029,Arsenal,38,21,7,10,73,51,22,70,0
+9194,S-2018-1,2018,1,Premier League,None,6,T-022,Manchester United,38,19,9,10,65,54,11,66,0
+9195,S-2018-1,2018,1,Premier League,None,7,T-012,Wolverhampton Wanderers,38,16,9,13,47,46,1,57,0
+9196,S-2018-1,2018,1,Premier League,None,8,T-007,Everton,38,15,9,14,54,46,8,54,0
+9197,S-2018-1,2018,1,Premier League,None,9,T-036,Leicester City,38,15,7,16,51,48,3,52,0
+9198,S-2018-1,2018,1,Premier League,None,10,T-063,West Ham United,38,15,7,16,52,55,-3,52,0
+9199,S-2018-1,2018,1,Premier League,None,11,T-085,Watford,38,14,8,16,52,59,-7,50,0
+9200,S-2018-1,2018,1,Premier League,None,12,T-068,Crystal Palace,38,14,7,17,51,53,-2,49,0
+9201,S-2018-1,2018,1,Premier League,None,13,T-032,Newcastle United,38,12,9,17,42,48,-6,45,0
+9202,S-2018-1,2018,1,Premier League,None,14,T-102,Bournemouth,38,13,6,19,56,70,-14,45,0
+9203,S-2018-1,2018,1,Premier League,None,15,T-005,Burnley,38,11,7,20,45,68,-23,40,0
+9204,S-2018-1,2018,1,Premier League,None,16,T-081,Southampton,38,9,12,17,45,65,-20,39,0
+9205,S-2018-1,2018,1,Premier League,None,17,T-065,Brighton & Hove Albion,38,9,9,20,35,60,-25,36,0
+9206,S-2018-1,2018,1,Premier League,None,18,T-067,Cardiff City,38,10,4,24,34,69,-35,34,0
+9207,S-2018-1,2018,1,Premier League,None,19,T-055,Fulham,38,7,5,26,34,81,-47,26,0
+9208,S-2018-1,2018,1,Premier League,None,20,T-059,Huddersfield Town,38,3,7,28,22,76,-54,16,0
+9209,S-2018-2,2018,2,Championship,None,1,T-076,Norwich City,46,27,13,6,93,57,36,94,0
+9210,S-2018-2,2018,2,Championship,None,2,T-026,Sheffield United,46,26,11,9,78,41,37,89,0
+9211,S-2018-2,2018,2,Championship,None,3,T-071,Leeds United,46,25,8,13,73,50,23,83,0
+9212,S-2018-2,2018,2,Championship,None,4,T-011,West Bromwich Albion,46,23,11,12,87,62,25,80,0
+9213,S-2018-2,2018,2,Championship,None,5,T-002,Aston Villa,46,20,16,10,82,61,21,76,0
+9214,S-2018-2,2018,2,Championship,None,6,T-006,Derby County,46,20,14,12,69,54,15,74,0
+9215,S-2018-2,2018,2,Championship,None,7,T-045,Middlesbrough,46,20,13,13,49,41,8,73,0
+9216,S-2018-2,2018,2,Championship,None,8,T-047,Bristol City,46,19,13,14,59,53,6,70,0
+9217,S-2018-2,2018,2,Championship,None,9,T-024,Nottingham Forest,46,17,15,14,61,54,7,66,0
+9218,S-2018-2,2018,2,Championship,None,10,T-083,Swansea City,46,18,11,17,65,62,3,65,0
+9219,S-2018-2,2018,2,Championship,None,11,T-064,Brentford,46,17,13,16,73,59,14,64,0
+9220,S-2018-2,2018,2,Championship,None,12,T-027,Sheffield Wednesday,46,16,16,14,60,62,-2,64,0
+9221,S-2018-2,2018,2,Championship,None,13,T-052,Hull City,46,17,11,18,66,68,-2,62,0
+9222,S-2018-2,2018,2,Championship,None,14,T-009,Preston North End,46,16,13,17,67,67,0,61,0
+9223,S-2018-2,2018,2,Championship,None,15,T-003,Blackburn Rovers,46,16,12,18,64,69,-5,60,0
+9224,S-2018-2,2018,2,Championship,None,16,T-010,Stoke City,46,11,22,13,45,52,-7,55,0
+9225,S-2018-2,2018,2,Championship,None,17,T-015,Birmingham City,46,14,19,13,64,58,6,52,-9
+9226,S-2018-2,2018,2,Championship,None,18,T-122,Wigan Athletic,46,13,13,20,51,64,-13,52,0
+9227,S-2018-2,2018,2,Championship,None,19,T-079,Queens Park Rangers,46,14,9,23,53,71,-18,51,0
+9228,S-2018-2,2018,2,Championship,None,20,T-080,Reading,46,10,17,19,49,66,-17,47,0
+9229,S-2018-2,2018,2,Championship,None,21,T-073,Millwall,46,10,14,22,48,64,-16,44,0
+9230,S-2018-2,2018,2,Championship,None,22,T-104,Rotherham United,46,8,16,22,52,83,-31,40,0
+9231,S-2018-2,2018,2,Championship,None,23,T-004,Bolton Wanderers,46,8,8,30,29,78,-49,32,0
+9232,S-2018-2,2018,2,Championship,None,24,T-112,Ipswich Town,46,5,16,25,36,77,-41,31,0
+9281,S-2019-1,2019,1,Premier League,None,1,T-030,Liverpool,38,32,3,3,85,33,52,99,0
+9282,S-2019-1,2019,1,Premier League,None,2,T-021,Manchester City,38,26,3,9,102,35,67,81,0
+9283,S-2019-1,2019,1,Premier League,None,3,T-022,Manchester United,38,18,12,8,66,36,30,66,0
+9284,S-2019-1,2019,1,Premier League,None,4,T-051,Chelsea,38,20,6,12,69,54,15,66,0
+9285,S-2019-1,2019,1,Premier League,None,5,T-036,Leicester City,38,18,8,12,67,41,26,62,0
+9286,S-2019-1,2019,1,Premier League,None,6,T-058,Tottenham Hotspur,38,16,11,11,61,47,14,59,0
+9287,S-2019-1,2019,1,Premier League,None,7,T-012,Wolverhampton Wanderers,38,15,14,9,51,40,11,59,0
+9288,S-2019-1,2019,1,Premier League,None,8,T-029,Arsenal,38,14,14,10,56,48,8,56,0
+9289,S-2019-1,2019,1,Premier League,None,9,T-026,Sheffield United,38,14,12,12,39,39,0,54,0
+9290,S-2019-1,2019,1,Premier League,None,10,T-005,Burnley,38,15,9,14,43,50,-7,54,0
+9291,S-2019-1,2019,1,Premier League,None,11,T-081,Southampton,38,15,7,16,51,60,-9,52,0
+9292,S-2019-1,2019,1,Premier League,None,12,T-007,Everton,38,13,10,15,44,56,-12,49,0
+9293,S-2019-1,2019,1,Premier League,None,13,T-032,Newcastle United,38,11,11,16,38,58,-20,44,0
+9294,S-2019-1,2019,1,Premier League,None,14,T-068,Crystal Palace,38,11,10,17,31,50,-19,43,0
+9295,S-2019-1,2019,1,Premier League,None,15,T-065,Brighton & Hove Albion,38,9,14,15,39,54,-15,41,0
+9296,S-2019-1,2019,1,Premier League,None,16,T-063,West Ham United,38,10,9,19,49,62,-13,39,0
+9297,S-2019-1,2019,1,Premier League,None,17,T-002,Aston Villa,38,9,8,21,41,67,-26,35,0
+9298,S-2019-1,2019,1,Premier League,None,18,T-102,Bournemouth,38,9,7,22,40,65,-25,34,0
+9299,S-2019-1,2019,1,Premier League,None,19,T-085,Watford,38,8,10,20,36,64,-28,34,0
+9300,S-2019-1,2019,1,Premier League,None,20,T-076,Norwich City,38,5,6,27,26,75,-49,21,0
+9301,S-2019-2,2019,2,Championship,None,1,T-071,Leeds United,46,28,9,9,77,35,42,93,0
+9302,S-2019-2,2019,2,Championship,None,2,T-011,West Bromwich Albion,46,22,17,7,77,45,32,83,0
+9303,S-2019-2,2019,2,Championship,None,3,T-064,Brentford,46,24,9,13,80,38,42,81,0
+9304,S-2019-2,2019,2,Championship,None,4,T-055,Fulham,46,23,12,11,64,48,16,81,0
+9305,S-2019-2,2019,2,Championship,None,5,T-067,Cardiff City,46,19,16,11,68,58,10,73,0
+9306,S-2019-2,2019,2,Championship,None,6,T-083,Swansea City,46,18,16,12,62,53,9,70,0
+9307,S-2019-2,2019,2,Championship,None,7,T-024,Nottingham Forest,46,18,16,12,58,50,8,70,0
+9308,S-2019-2,2019,2,Championship,None,8,T-073,Millwall,46,17,17,12,57,51,6,68,0
+9309,S-2019-2,2019,2,Championship,None,9,T-009,Preston North End,46,18,12,16,59,54,5,66,0
+9310,S-2019-2,2019,2,Championship,None,10,T-006,Derby County,46,17,13,16,62,64,-2,64,0
+9311,S-2019-2,2019,2,Championship,None,11,T-003,Blackburn Rovers,46,17,12,17,66,63,3,63,0
+9312,S-2019-2,2019,2,Championship,None,12,T-047,Bristol City,46,17,12,17,60,65,-5,63,0
+9313,S-2019-2,2019,2,Championship,None,13,T-079,Queens Park Rangers,46,16,10,20,67,76,-9,58,0
+9314,S-2019-2,2019,2,Championship,None,14,T-080,Reading,46,15,11,20,59,58,1,56,0
+9315,S-2019-2,2019,2,Championship,None,15,T-010,Stoke City,46,16,8,22,62,68,-6,56,0
+9316,S-2019-2,2019,2,Championship,None,16,T-027,Sheffield Wednesday,46,15,11,20,58,66,-8,56,0
+9317,S-2019-2,2019,2,Championship,None,17,T-045,Middlesbrough,46,13,14,19,48,61,-13,53,0
+9318,S-2019-2,2019,2,Championship,None,18,T-059,Huddersfield Town,46,13,12,21,52,70,-18,51,0
+9319,S-2019-2,2019,2,Championship,None,19,T-040,Luton Town,46,14,9,23,54,82,-28,51,0
+9320,S-2019-2,2019,2,Championship,None,20,T-015,Birmingham City,46,12,14,20,54,75,-21,50,0
+9321,S-2019-2,2019,2,Championship,None,21,T-041,Barnsley,46,12,13,21,49,69,-20,49,0
+9322,S-2019-2,2019,2,Championship,None,22,T-090,Charlton Athletic,46,12,12,22,50,65,-15,48,0
+9323,S-2019-2,2019,2,Championship,None,23,T-122,Wigan Athletic,46,15,14,17,57,56,1,47,-12
+9324,S-2019-2,2019,2,Championship,None,24,T-052,Hull City,46,12,9,25,57,87,-30,45,0
+9373,S-2020-1,2020,1,Premier League,None,1,T-021,Manchester City,38,27,5,6,83,32,51,86,0
+9374,S-2020-1,2020,1,Premier League,None,2,T-022,Manchester United,38,21,11,6,73,44,29,74,0
+9375,S-2020-1,2020,1,Premier League,None,3,T-030,Liverpool,38,20,9,9,68,42,26,69,0
+9376,S-2020-1,2020,1,Premier League,None,4,T-051,Chelsea,38,19,10,9,58,36,22,67,0
+9377,S-2020-1,2020,1,Premier League,None,5,T-036,Leicester City,38,20,6,12,68,50,18,66,0
+9378,S-2020-1,2020,1,Premier League,None,6,T-063,West Ham United,38,19,8,11,62,47,15,65,0
+9379,S-2020-1,2020,1,Premier League,None,7,T-058,Tottenham Hotspur,38,18,8,12,68,45,23,62,0
+9380,S-2020-1,2020,1,Premier League,None,8,T-029,Arsenal,38,18,7,13,55,39,16,61,0
+9381,S-2020-1,2020,1,Premier League,None,9,T-071,Leeds United,38,18,5,15,62,54,8,59,0
+9382,S-2020-1,2020,1,Premier League,None,10,T-007,Everton,38,17,8,13,47,48,-1,59,0
+9383,S-2020-1,2020,1,Premier League,None,11,T-002,Aston Villa,38,16,7,15,55,46,9,55,0
+9384,S-2020-1,2020,1,Premier League,None,12,T-032,Newcastle United,38,12,9,17,46,62,-16,45,0
+9385,S-2020-1,2020,1,Premier League,None,13,T-012,Wolverhampton Wanderers,38,12,9,17,36,52,-16,45,0
+9386,S-2020-1,2020,1,Premier League,None,14,T-068,Crystal Palace,38,12,8,18,41,66,-25,44,0
+9387,S-2020-1,2020,1,Premier League,None,15,T-081,Southampton,38,12,7,19,47,68,-21,43,0
+9388,S-2020-1,2020,1,Premier League,None,16,T-065,Brighton & Hove Albion,38,9,14,15,40,46,-6,41,0
+9389,S-2020-1,2020,1,Premier League,None,17,T-005,Burnley,38,10,9,19,33,55,-22,39,0
+9390,S-2020-1,2020,1,Premier League,None,18,T-055,Fulham,38,5,13,20,27,53,-26,28,0
+9391,S-2020-1,2020,1,Premier League,None,19,T-011,West Bromwich Albion,38,5,11,22,35,76,-41,26,0
+9392,S-2020-1,2020,1,Premier League,None,20,T-026,Sheffield United,38,7,2,29,20,63,-43,23,0
+9393,S-2020-2,2020,2,Championship,None,1,T-076,Norwich City,46,29,10,7,75,36,39,97,0
+9394,S-2020-2,2020,2,Championship,None,2,T-085,Watford,46,27,10,9,63,30,33,91,0
+9395,S-2020-2,2020,2,Championship,None,3,T-064,Brentford,46,24,15,7,79,42,37,87,0
+9396,S-2020-2,2020,2,Championship,None,4,T-083,Swansea City,46,23,11,12,56,39,17,80,0
+9397,S-2020-2,2020,2,Championship,None,5,T-041,Barnsley,46,23,9,14,58,50,8,78,0
+9398,S-2020-2,2020,2,Championship,None,6,T-102,Bournemouth,46,22,11,13,73,46,27,77,0
+9399,S-2020-2,2020,2,Championship,None,7,T-080,Reading,46,19,13,14,62,54,8,70,0
+9400,S-2020-2,2020,2,Championship,None,8,T-067,Cardiff City,46,18,14,14,66,49,17,68,0
+9401,S-2020-2,2020,2,Championship,None,9,T-079,Queens Park Rangers,46,19,11,16,57,55,2,68,0
+9402,S-2020-2,2020,2,Championship,None,10,T-045,Middlesbrough,46,18,10,18,55,53,2,64,0
+9403,S-2020-2,2020,2,Championship,None,11,T-073,Millwall,46,15,17,14,47,52,-5,62,0
+9404,S-2020-2,2020,2,Championship,None,12,T-040,Luton Town,46,17,11,18,41,52,-11,62,0
+9405,S-2020-2,2020,2,Championship,None,13,T-009,Preston North End,46,18,7,21,49,56,-7,61,0
+9406,S-2020-2,2020,2,Championship,None,14,T-010,Stoke City,46,15,15,16,50,52,-2,60,0
+9407,S-2020-2,2020,2,Championship,None,15,T-003,Blackburn Rovers,46,15,12,19,65,54,11,57,0
+9408,S-2020-2,2020,2,Championship,None,16,T-060,Coventry City,46,14,13,19,49,61,-12,55,0
+9409,S-2020-2,2020,2,Championship,None,17,T-024,Nottingham Forest,46,12,16,18,37,45,-8,52,0
+9410,S-2020-2,2020,2,Championship,None,18,T-015,Birmingham City,46,13,13,20,37,61,-24,52,0
+9411,S-2020-2,2020,2,Championship,None,19,T-047,Bristol City,46,15,6,25,46,68,-22,51,0
+9412,S-2020-2,2020,2,Championship,None,20,T-059,Huddersfield Town,46,12,13,21,50,71,-21,49,0
+9413,S-2020-2,2020,2,Championship,None,21,T-006,Derby County,46,11,11,24,36,58,-22,44,0
+9414,S-2020-2,2020,2,Championship,None,22,T-126,Wycombe Wanderers,46,11,10,25,39,69,-30,43,0
+9415,S-2020-2,2020,2,Championship,None,23,T-104,Rotherham United,46,11,9,26,44,60,-16,42,0
+9416,S-2020-2,2020,2,Championship,None,24,T-027,Sheffield Wednesday,46,12,11,23,40,61,-21,41,-6
+9465,S-2021-1,2021,1,Premier League,None,1,T-021,Manchester City,38,29,6,3,99,26,73,93,0
+9466,S-2021-1,2021,1,Premier League,None,2,T-030,Liverpool,38,28,8,2,94,26,68,92,0
+9467,S-2021-1,2021,1,Premier League,None,3,T-051,Chelsea,38,21,11,6,76,33,43,74,0
+9468,S-2021-1,2021,1,Premier League,None,4,T-058,Tottenham Hotspur,38,22,5,11,69,40,29,71,0
+9469,S-2021-1,2021,1,Premier League,None,5,T-029,Arsenal,38,22,3,13,61,48,13,69,0
+9470,S-2021-1,2021,1,Premier League,None,6,T-022,Manchester United,38,16,10,12,57,57,0,58,0
+9471,S-2021-1,2021,1,Premier League,None,7,T-063,West Ham United,38,16,8,14,60,51,9,56,0
+9472,S-2021-1,2021,1,Premier League,None,8,T-036,Leicester City,38,14,10,14,62,59,3,52,0
+9473,S-2021-1,2021,1,Premier League,None,9,T-065,Brighton & Hove Albion,38,12,15,11,42,44,-2,51,0
+9474,S-2021-1,2021,1,Premier League,None,10,T-012,Wolverhampton Wanderers,38,15,6,17,38,43,-5,51,0
+9475,S-2021-1,2021,1,Premier League,None,11,T-032,Newcastle United,38,13,10,15,44,62,-18,49,0
+9476,S-2021-1,2021,1,Premier League,None,12,T-068,Crystal Palace,38,11,15,12,50,46,4,48,0
+9477,S-2021-1,2021,1,Premier League,None,13,T-064,Brentford,38,13,7,18,48,56,-8,46,0
+9478,S-2021-1,2021,1,Premier League,None,14,T-002,Aston Villa,38,13,6,19,52,54,-2,45,0
+9479,S-2021-1,2021,1,Premier League,None,15,T-081,Southampton,38,9,13,16,43,67,-24,40,0
+9480,S-2021-1,2021,1,Premier League,None,16,T-007,Everton,38,11,6,21,43,66,-23,39,0
+9481,S-2021-1,2021,1,Premier League,None,17,T-071,Leeds United,38,9,11,18,42,79,-37,38,0
+9482,S-2021-1,2021,1,Premier League,None,18,T-005,Burnley,38,7,14,17,34,53,-19,35,0
+9483,S-2021-1,2021,1,Premier League,None,19,T-085,Watford,38,6,5,27,34,77,-43,23,0
+9484,S-2021-1,2021,1,Premier League,None,20,T-076,Norwich City,38,5,7,26,23,84,-61,22,0
+9485,S-2021-2,2021,2,Championship,None,1,T-055,Fulham,46,27,9,10,106,43,63,90,0
+9486,S-2021-2,2021,2,Championship,None,2,T-102,Bournemouth,46,25,13,8,74,39,35,88,0
+9487,S-2021-2,2021,2,Championship,None,3,T-059,Huddersfield Town,46,23,13,10,64,47,17,82,0
+9488,S-2021-2,2021,2,Championship,None,4,T-024,Nottingham Forest,46,23,11,12,73,40,33,80,0
+9489,S-2021-2,2021,2,Championship,None,5,T-026,Sheffield United,46,21,12,13,63,45,18,75,0
+9490,S-2021-2,2021,2,Championship,None,6,T-040,Luton Town,46,21,12,13,63,55,8,75,0
+9491,S-2021-2,2021,2,Championship,None,7,T-045,Middlesbrough,46,20,10,16,59,50,9,70,0
+9492,S-2021-2,2021,2,Championship,None,8,T-003,Blackburn Rovers,46,19,12,15,59,50,9,69,0
+9493,S-2021-2,2021,2,Championship,None,9,T-073,Millwall,46,18,15,13,53,45,8,69,0
+9494,S-2021-2,2021,2,Championship,None,10,T-011,West Bromwich Albion,46,18,13,15,52,45,7,67,0
+9495,S-2021-2,2021,2,Championship,None,11,T-079,Queens Park Rangers,46,19,9,18,60,59,1,66,0
+9496,S-2021-2,2021,2,Championship,None,12,T-060,Coventry City,46,17,13,16,60,59,1,64,0
+9497,S-2021-2,2021,2,Championship,None,13,T-009,Preston North End,46,16,16,14,52,56,-4,64,0
+9498,S-2021-2,2021,2,Championship,None,14,T-010,Stoke City,46,17,11,18,57,52,5,62,0
+9499,S-2021-2,2021,2,Championship,None,15,T-083,Swansea City,46,16,13,17,58,68,-10,61,0
+9500,S-2021-2,2021,2,Championship,None,16,T-038,Blackpool,46,16,12,18,54,58,-4,60,0
+9501,S-2021-2,2021,2,Championship,None,17,T-047,Bristol City,46,15,10,21,62,77,-15,55,0
+9502,S-2021-2,2021,2,Championship,None,18,T-067,Cardiff City,46,15,8,23,50,68,-18,53,0
+9503,S-2021-2,2021,2,Championship,None,19,T-052,Hull City,46,14,9,23,41,54,-13,51,0
+9504,S-2021-2,2021,2,Championship,None,20,T-015,Birmingham City,46,11,14,21,50,75,-25,47,0
+9505,S-2021-2,2021,2,Championship,None,21,T-080,Reading,46,13,8,25,54,87,-33,41,-6
+9506,S-2021-2,2021,2,Championship,None,22,T-117,Peterborough United,46,9,10,27,43,87,-44,37,0
+9507,S-2021-2,2021,2,Championship,None,23,T-006,Derby County,46,14,13,19,45,53,-8,34,-21
+9508,S-2021-2,2021,2,Championship,None,24,T-041,Barnsley,46,6,12,28,33,73,-40,30,0
+9557,S-2022-1,2022,1,Premier League,None,1,T-021,Manchester City,38,28,5,5,94,33,61,89,0
+9558,S-2022-1,2022,1,Premier League,None,2,T-029,Arsenal,38,26,6,6,88,43,45,84,0
+9559,S-2022-1,2022,1,Premier League,None,3,T-022,Manchester United,38,23,6,9,58,43,15,75,0
+9560,S-2022-1,2022,1,Premier League,None,4,T-032,Newcastle United,38,19,14,5,68,33,35,71,0
+9561,S-2022-1,2022,1,Premier League,None,5,T-030,Liverpool,38,19,10,9,75,47,28,67,0
+9562,S-2022-1,2022,1,Premier League,None,6,T-065,Brighton & Hove Albion,38,18,8,12,72,53,19,62,0
+9563,S-2022-1,2022,1,Premier League,None,7,T-002,Aston Villa,38,18,7,13,51,46,5,61,0
+9564,S-2022-1,2022,1,Premier League,None,8,T-058,Tottenham Hotspur,38,18,6,14,70,63,7,60,0
+9565,S-2022-1,2022,1,Premier League,None,9,T-064,Brentford,38,15,14,9,58,46,12,59,0
+9566,S-2022-1,2022,1,Premier League,None,10,T-055,Fulham,38,15,7,16,55,53,2,52,0
+9567,S-2022-1,2022,1,Premier League,None,11,T-068,Crystal Palace,38,11,12,15,40,49,-9,45,0
+9568,S-2022-1,2022,1,Premier League,None,12,T-051,Chelsea,38,11,11,16,38,47,-9,44,0
+9569,S-2022-1,2022,1,Premier League,None,13,T-012,Wolverhampton Wanderers,38,11,8,19,31,58,-27,41,0
+9570,S-2022-1,2022,1,Premier League,None,14,T-063,West Ham United,38,11,7,20,42,55,-13,40,0
+9571,S-2022-1,2022,1,Premier League,None,15,T-102,Bournemouth,38,11,6,21,37,71,-34,39,0
+9572,S-2022-1,2022,1,Premier League,None,16,T-024,Nottingham Forest,38,9,11,18,38,68,-30,38,0
+9573,S-2022-1,2022,1,Premier League,None,17,T-007,Everton,38,8,12,18,34,57,-23,36,0
+9574,S-2022-1,2022,1,Premier League,None,18,T-036,Leicester City,38,9,7,22,51,68,-17,34,0
+9575,S-2022-1,2022,1,Premier League,None,19,T-071,Leeds United,38,7,10,21,48,78,-30,31,0
+9576,S-2022-1,2022,1,Premier League,None,20,T-081,Southampton,38,6,7,25,36,73,-37,25,0
+9577,S-2022-2,2022,2,Championship,None,1,T-005,Burnley,46,29,14,3,87,35,52,101,0
+9578,S-2022-2,2022,2,Championship,None,2,T-026,Sheffield United,46,28,7,11,73,39,34,91,0
+9579,S-2022-2,2022,2,Championship,None,3,T-040,Luton Town,46,21,17,8,57,39,18,80,0
+9580,S-2022-2,2022,2,Championship,None,4,T-045,Middlesbrough,46,22,9,15,84,56,28,75,0
+9581,S-2022-2,2022,2,Championship,None,5,T-060,Coventry City,46,18,16,12,58,46,12,70,0
+9582,S-2022-2,2022,2,Championship,None,6,T-013,Sunderland,46,18,15,13,68,55,13,69,0
+9583,S-2022-2,2022,2,Championship,None,7,T-003,Blackburn Rovers,46,20,9,17,52,54,-2,69,0
+9584,S-2022-2,2022,2,Championship,None,8,T-073,Millwall,46,19,11,16,57,50,7,68,0
+9585,S-2022-2,2022,2,Championship,None,9,T-011,West Bromwich Albion,46,18,12,16,59,53,6,66,0
+9586,S-2022-2,2022,2,Championship,None,10,T-083,Swansea City,46,18,12,16,68,64,4,66,0
+9587,S-2022-2,2022,2,Championship,None,11,T-085,Watford,46,16,15,15,56,53,3,63,0
+9588,S-2022-2,2022,2,Championship,None,12,T-009,Preston North End,46,17,12,17,45,59,-14,63,0
+9589,S-2022-2,2022,2,Championship,None,13,T-076,Norwich City,46,17,11,18,57,54,3,62,0
+9590,S-2022-2,2022,2,Championship,None,14,T-047,Bristol City,46,15,14,17,55,56,-1,59,0
+9591,S-2022-2,2022,2,Championship,None,15,T-052,Hull City,46,14,16,16,51,61,-10,58,0
+9592,S-2022-2,2022,2,Championship,None,16,T-010,Stoke City,46,14,11,21,55,54,1,53,0
+9593,S-2022-2,2022,2,Championship,None,17,T-015,Birmingham City,46,14,11,21,47,58,-11,53,0
+9594,S-2022-2,2022,2,Championship,None,18,T-059,Huddersfield Town,46,14,11,21,47,62,-15,53,0
+9595,S-2022-2,2022,2,Championship,None,19,T-104,Rotherham United,46,11,17,18,49,60,-11,50,0
+9596,S-2022-2,2022,2,Championship,None,20,T-079,Queens Park Rangers,46,13,11,22,44,71,-27,50,0
+9597,S-2022-2,2022,2,Championship,None,21,T-067,Cardiff City,46,13,10,23,41,58,-17,49,0
+9598,S-2022-2,2022,2,Championship,None,22,T-080,Reading,46,13,11,22,46,68,-22,44,-6
+9599,S-2022-2,2022,2,Championship,None,23,T-038,Blackpool,46,11,11,24,48,72,-24,44,0
+9600,S-2022-2,2022,2,Championship,None,24,T-122,Wigan Athletic,46,10,15,21,38,65,-27,42,-3
+9649,S-2023-1,2023,1,Premier League,None,1,T-021,Manchester City,38,28,7,3,96,34,62,91,0
+9650,S-2023-1,2023,1,Premier League,None,2,T-029,Arsenal,38,28,5,5,91,29,62,89,0
+9651,S-2023-1,2023,1,Premier League,None,3,T-030,Liverpool,38,24,10,4,86,41,45,82,0
+9652,S-2023-1,2023,1,Premier League,None,4,T-002,Aston Villa,38,20,8,10,76,61,15,68,0
+9653,S-2023-1,2023,1,Premier League,None,5,T-058,Tottenham Hotspur,38,20,6,12,74,61,13,66,0
+9654,S-2023-1,2023,1,Premier League,None,6,T-051,Chelsea,38,18,9,11,77,63,14,63,0
+9655,S-2023-1,2023,1,Premier League,None,7,T-032,Newcastle United,38,18,6,14,85,62,23,60,0
+9656,S-2023-1,2023,1,Premier League,None,8,T-022,Manchester United,38,18,6,14,57,58,-1,60,0
+9657,S-2023-1,2023,1,Premier League,None,9,T-063,West Ham United,38,14,10,14,60,74,-14,52,0
+9658,S-2023-1,2023,1,Premier League,None,10,T-068,Crystal Palace,38,13,10,15,57,58,-1,49,0
+9659,S-2023-1,2023,1,Premier League,None,11,T-065,Brighton & Hove Albion,38,12,12,14,55,62,-7,48,0
+9660,S-2023-1,2023,1,Premier League,None,12,T-102,Bournemouth,38,13,9,16,54,67,-13,48,0
+9661,S-2023-1,2023,1,Premier League,None,13,T-055,Fulham,38,13,8,17,55,61,-6,47,0
+9662,S-2023-1,2023,1,Premier League,None,14,T-012,Wolverhampton Wanderers,38,13,7,18,50,65,-15,46,0
+9663,S-2023-1,2023,1,Premier League,None,15,T-007,Everton,38,13,9,16,40,51,-11,40,-8
+9664,S-2023-1,2023,1,Premier League,None,16,T-064,Brentford,38,10,9,19,56,65,-9,39,0
+9665,S-2023-1,2023,1,Premier League,None,17,T-024,Nottingham Forest,38,9,9,20,49,67,-18,32,-4
+9666,S-2023-1,2023,1,Premier League,None,18,T-040,Luton Town,38,6,8,24,52,85,-33,26,0
+9667,S-2023-1,2023,1,Premier League,None,19,T-005,Burnley,38,5,9,24,41,78,-37,24,0
+9668,S-2023-1,2023,1,Premier League,None,20,T-026,Sheffield United,38,3,7,28,35,104,-69,16,0
+9669,S-2023-2,2023,2,Championship,None,1,T-036,Leicester City,46,31,4,11,89,41,48,97,0
+9670,S-2023-2,2023,2,Championship,None,2,T-112,Ipswich Town,46,28,12,6,92,57,35,96,0
+9671,S-2023-2,2023,2,Championship,None,3,T-071,Leeds United,46,27,9,10,81,43,38,90,0
+9672,S-2023-2,2023,2,Championship,None,4,T-081,Southampton,46,26,9,11,87,63,24,87,0
+9673,S-2023-2,2023,2,Championship,None,5,T-011,West Bromwich Albion,46,21,12,13,70,47,23,75,0
+9674,S-2023-2,2023,2,Championship,None,6,T-076,Norwich City,46,21,10,15,79,64,15,73,0
+9675,S-2023-2,2023,2,Championship,None,7,T-052,Hull City,46,19,13,14,68,60,8,70,0
+9676,S-2023-2,2023,2,Championship,None,8,T-045,Middlesbrough,46,20,9,17,71,62,9,69,0
+9677,S-2023-2,2023,2,Championship,None,9,T-060,Coventry City,46,17,13,16,70,59,11,64,0
+9678,S-2023-2,2023,2,Championship,None,10,T-009,Preston North End,46,18,9,19,56,67,-11,63,0
+9679,S-2023-2,2023,2,Championship,None,11,T-047,Bristol City,46,17,11,18,53,51,2,62,0
+9680,S-2023-2,2023,2,Championship,None,12,T-067,Cardiff City,46,19,5,22,53,70,-17,62,0
+9681,S-2023-2,2023,2,Championship,None,13,T-073,Millwall,46,16,11,19,45,55,-10,59,0
+9682,S-2023-2,2023,2,Championship,None,14,T-083,Swansea City,46,15,12,19,59,65,-6,57,0
+9683,S-2023-2,2023,2,Championship,None,15,T-085,Watford,46,13,17,16,61,61,0,56,0
+9684,S-2023-2,2023,2,Championship,None,16,T-013,Sunderland,46,16,8,22,52,54,-2,56,0
+9685,S-2023-2,2023,2,Championship,None,17,T-010,Stoke City,46,15,11,20,49,60,-11,56,0
+9686,S-2023-2,2023,2,Championship,None,18,T-079,Queens Park Rangers,46,15,11,20,47,58,-11,56,0
+9687,S-2023-2,2023,2,Championship,None,19,T-003,Blackburn Rovers,46,14,11,21,60,74,-14,53,0
+9688,S-2023-2,2023,2,Championship,None,20,T-027,Sheffield Wednesday,46,15,8,23,44,68,-24,53,0
+9689,S-2023-2,2023,2,Championship,None,21,T-077,Plymouth Argyle,46,13,12,21,59,70,-11,51,0
+9690,S-2023-2,2023,2,Championship,None,22,T-015,Birmingham City,46,13,11,22,50,65,-15,50,0
+9691,S-2023-2,2023,2,Championship,None,23,T-059,Huddersfield Town,46,9,18,19,48,77,-29,45,0
+9692,S-2023-2,2023,2,Championship,None,24,T-104,Rotherham United,46,5,12,29,37,89,-52,27,0

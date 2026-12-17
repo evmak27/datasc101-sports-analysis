@@ -1,4 +1,8 @@
 from pathlib import Path
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 import numpy as np
 from load_data import load_standings
 
@@ -235,6 +239,43 @@ def save_report(text, path=RESULTS_PATH):
     path.write_text(text, encoding="utf-8")
 
 
+def plot_by_season(by_season, output_dir=CHARTS_DIR):
+    output_dir.mkdir(parents=True, exist_ok=True)
+    seasons = [item["season"] for item in by_season]
+    avg_points = [item["avg_points"] for item in by_season]
+    min_y = min(avg_points) - 0.6
+    max_y = max(avg_points) + 0.6
+
+    fig, ax = plt.subplots(figsize=(11, 5.5))
+    ax.plot(seasons, avg_points, marker="o", linewidth=2.2, color="#1f77b4", markersize=6, label="Среднее очков на команду")
+    ax.fill_between(seasons, avg_points, min_y, color="#1f77b4", alpha=0.14)
+
+    peak = max(by_season, key=lambda item: item["avg_points"])
+    ax.annotate(
+        f"Пик: {peak['season']} ({peak['avg_points']:.2f})",
+        xy=(peak["season"], peak["avg_points"]),
+        xytext=(peak["season"] - 3.2, peak["avg_points"] + 0.32),
+        arrowprops={"arrowstyle": "->", "color": "#d62728", "lw": 1.3},
+        fontsize=9.5,
+        fontweight="bold",
+        color="#d62728",
+    )
+
+    ax.set_title("Динамика среднего количества очков за сезон (2004–2023)", fontsize=13, fontweight="bold", pad=12)
+    ax.set_xlabel("Сезон (год начала)", fontsize=11)
+    ax.set_ylabel("Среднее количество очков, шт.", fontsize=11)
+    ax.set_xticks(seasons)
+    ax.set_xticklabels([str(year) for year in seasons], rotation=45, ha="right")
+    ax.set_ylim(min_y, max_y)
+    ax.grid(True, linestyle="--", alpha=0.5)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.legend(loc="lower right")
+
+    fig.savefig(output_dir / "by_season.png", dpi=160, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     rows = load_standings()
     summary = calc_points_summary(rows)
@@ -258,6 +299,7 @@ def main():
     )
     print(report_text)
     save_report(report_text)
+    plot_by_season(by_season)
 
 
 if __name__ == "__main__":

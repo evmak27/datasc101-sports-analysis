@@ -1,4 +1,5 @@
 from pathlib import Path
+import numpy as np
 from load_data import load_standings
 
 
@@ -117,7 +118,30 @@ def calc_points_per_match(rows):
     }
 
 
-def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_season, divisions, ppm_stats):
+def run_numpy_analysis(rows):
+    values = np.array([row["points"] for row in rows], dtype=float)
+    above_average = values[values > values.mean()]
+    return {
+        "values_shape": values.shape,
+        "values_mean": float(values.mean()),
+        "values_max": float(values.max()),
+        "above_average_count": int(len(above_average)),
+    }
+
+
+def format_numpy_section(numpy_stats):
+    lines = [
+        "",
+        "7. Блок NumPy",
+        f"Одномерный массив values (points): shape = {numpy_stats['values_shape']}",
+        f"values.mean() = {numpy_stats['values_mean']:.2f}",
+        f"values.max() = {numpy_stats['values_max']:.0f}",
+        f"Булева маска above_average = values[values > values.mean()]: len(above_average) = {numpy_stats['above_average_count']}",
+    ]
+    return "\n".join(lines)
+
+
+def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_season, divisions, ppm_stats, numpy_stats):
     top_team, top_points = ranked_teams[0]
     peak_season = max(by_season, key=lambda item: item["total_points"])
     low_season = min(by_season, key=lambda item: item["total_points"])
@@ -193,6 +217,7 @@ def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_se
         ]
     )
 
+    lines.append(format_numpy_section(numpy_stats))
     return "\n".join(lines) + "\n"
 
 
@@ -209,6 +234,7 @@ def main():
     by_season = calc_points_by_season(rows)
     divisions = compare_divisions(rows)
     ppm_stats = calc_points_per_match(rows)
+    numpy_stats = run_numpy_analysis(rows)
 
     report_text = format_report(
         rows,
@@ -219,6 +245,7 @@ def main():
         by_season,
         divisions,
         ppm_stats,
+        numpy_stats,
     )
     print(report_text)
     save_report(report_text)

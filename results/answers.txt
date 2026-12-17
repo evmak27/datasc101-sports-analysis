@@ -63,3 +63,9 @@
 Лучший результат за сезон: Manchester City (2017, Premier League) — 100/38 = 2.632 очка/матч
 Худший результат за сезон: Derby County (2007, Premier League) — 11/38 = 0.289 очка/матч
 Лучший средний показатель за все сезоны: Manchester United — 1.997 очка/матч
+
+7. Блок NumPy
+Одномерный массив values (points): shape = (880,)
+values.mean() = 57.87
+values.max() = 106
+Булева маска above_average = values[values > values.mean()]: len(above_average) = 428

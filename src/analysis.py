@@ -79,6 +79,44 @@ def compare_divisions(rows):
     return comparison
 
 
+def calc_points_per_match(rows):
+    per_row = []
+    team_points = {}
+    team_played = {}
+    for row in rows:
+        ppm = row["points"] / row["played"]
+        per_row.append(
+            {
+                "season": row["season"],
+                "division": row["division"],
+                "team_name": row["team_name"],
+                "points": row["points"],
+                "played": row["played"],
+                "points_per_match": ppm,
+            }
+        )
+        team = row["team_name"]
+        team_points[team] = team_points.get(team, 0) + row["points"]
+        team_played[team] = team_played.get(team, 0) + row["played"]
+
+    avg_ppm = sum(item["points_per_match"] for item in per_row) / len(per_row)
+    best_row = max(per_row, key=lambda item: item["points_per_match"])
+    worst_row = min(per_row, key=lambda item: item["points_per_match"])
+
+    team_avg_ppm = {
+        team: team_points[team] / team_played[team] for team in team_points
+    }
+    best_team = max(team_avg_ppm.items(), key=lambda item: item[1])
+
+    return {
+        "rows": per_row,
+        "average": avg_ppm,
+        "best_row": best_row,
+        "worst_row": worst_row,
+        "best_team": best_team,
+    }
+
+
 def main():
     rows = load_standings()
     print(f"Количество строк: {count_rows(rows)}")
@@ -95,6 +133,12 @@ def main():
     divisions = compare_divisions(rows)
     for name, stats in divisions.items():
         print(f"{name}: строк={stats['rows']}, среднее очков={stats['avg_points']:.2f}, очки/матч={stats['points_per_match']:.3f}")
+    ppm_stats = calc_points_per_match(rows)
+    best_ppm = ppm_stats["best_row"]
+    print(
+        f"Очки/матчи: среднее={ppm_stats['average']:.3f}, лучший сезон={best_ppm['team_name']} "
+        f"({best_ppm['season']}, {best_ppm['points']}/{best_ppm['played']}={best_ppm['points_per_match']:.3f})"
+    )
 
 
 if __name__ == "__main__":

@@ -117,28 +117,111 @@ def calc_points_per_match(rows):
     }
 
 
+def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_season, divisions, ppm_stats):
+    top_team, top_points = ranked_teams[0]
+    peak_season = max(by_season, key=lambda item: item["total_points"])
+    low_season = min(by_season, key=lambda item: item["total_points"])
+    best_ppm = ppm_stats["best_row"]
+    worst_ppm = ppm_stats["worst_row"]
+    best_team_ppm, best_team_ppm_val = ppm_stats["best_team"]
+
+    lines = [
+        "============================================================",
+        "ОТЧЕТ ПО АНАЛИЗУ ДАННЫХ: АНГЛИЙСКИЙ ФУТБОЛ (2004-2023)",
+        "Исследовательский вопрос: Какие команды и сезоны набирают больше очков?",
+        "============================================================",
+        "",
+        "1. Объем данных",
+        f"Количество прочитанных строк из CSV: {count_rows(rows)}",
+        f"Количество уникальных команд: {len(ranked_teams)}",
+        f"Диапазон сезонов: {by_season[0]['season']}-{by_season[-1]['season']} ({len(by_season)} сезонов)",
+        "",
+        "2. Сводка по столбцу points (набранные очки)",
+        f"Сумма очков: {summary['total']}",
+        f"Среднее количество очков за сезон: {summary['average']:.2f}",
+        f"Минимум очков за сезон: {summary['min']}",
+        f"Максимум очков за сезон: {summary['max']}",
+        "",
+        "3. Лидеры среди команд",
+        f"Лидер по сумме очков за все сезоны: {top_team} — {top_points} очков (сезонов: {seasons_count[top_team]})",
+        f"Рекорд по очкам за один сезон: {best_season['team_name']} ({best_season['season']}, {best_season['division']}) — {best_season['points']} очков в {best_season['played']} матчах",
+        "Топ-10 команд по сумме очков:",
+    ]
+
+    for idx, (team, pts) in enumerate(ranked_teams[:10], start=1):
+        lines.append(f"  {idx:2d}. {team}: {pts} очков (сезонов: {seasons_count[team]})")
+
+    lines.extend(
+        [
+            "",
+            "4. Очки по сезонам в хронологическом порядке",
+            f"Пиковый сезон: {peak_season['season']} — {peak_season['total_points']} очков (в среднем {peak_season['avg_points']:.2f} на команду)",
+            f"Самый низкорезультативный сезон: {low_season['season']} — {low_season['total_points']} очков (в среднем {low_season['avg_points']:.2f} на команду)",
+        ]
+    )
+
+    for item in by_season:
+        lines.append(
+            f"  Сезон {item['season']}: команд={item['teams']}, сумма очков={item['total_points']}, среднее={item['avg_points']:.2f}"
+        )
+
+    lines.extend(["", "5. Сравнение двух групп (дивизионы)"])
+    for name, stats in divisions.items():
+        lines.append(
+            f"  {name}: строк={stats['rows']}, сумма очков={stats['total_points']}, "
+            f"среднее очков={stats['avg_points']:.2f}, матчей/сезон={stats['avg_played']:.0f}, "
+            f"среднее очки/матчи={stats['points_per_match']:.3f}, среднее голов={stats['avg_goals']:.2f}"
+        )
+
+    diff_points = divisions["Championship"]["avg_points"] - divisions["Premier League"]["avg_points"]
+    diff_ppm = divisions["Premier League"]["points_per_match"] - divisions["Championship"]["points_per_match"]
+    lines.append(
+        f"  Разница: в Championship в среднем на {diff_points:.2f} очка за сезон больше из-за 46 матчей против 38, "
+        f"но в пересчете на матч Premier League выше на {diff_ppm:.3f} очка/матч."
+    )
+
+    lines.extend(
+        [
+            "",
+            "6. Вычисляемая метрика: очки / матчи (points_per_match)",
+            f"Среднее значение по всему датасету: {ppm_stats['average']:.3f} очка/матч",
+            f"Лучший результат за сезон: {best_ppm['team_name']} ({best_ppm['season']}, {best_ppm['division']}) — "
+            f"{best_ppm['points']}/{best_ppm['played']} = {best_ppm['points_per_match']:.3f} очка/матч",
+            f"Худший результат за сезон: {worst_ppm['team_name']} ({worst_ppm['season']}, {worst_ppm['division']}) — "
+            f"{worst_ppm['points']}/{worst_ppm['played']} = {worst_ppm['points_per_match']:.3f} очка/матч",
+            f"Лучший средний показатель за все сезоны: {best_team_ppm} — {best_team_ppm_val:.3f} очка/матч",
+        ]
+    )
+
+    return "\n".join(lines) + "\n"
+
+
+def save_report(text, path=RESULTS_PATH):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
 def main():
     rows = load_standings()
-    print(f"Количество строк: {count_rows(rows)}")
     summary = calc_points_summary(rows)
-    print(f"Сумма очков: {summary['total']}, среднее: {summary['average']:.2f}")
     ranked_teams, seasons_count = calc_team_totals(rows)
-    top_team, top_points = ranked_teams[0]
-    print(f"Лидер по сумме очков: {top_team} ({top_points} за {seasons_count[top_team]} сезонов)")
-    best = find_best_single_season(rows)
-    print(f"Рекорд за один сезон: {best['team_name']} ({best['season']}, {best['division']}) — {best['points']} очков")
+    best_season = find_best_single_season(rows)
     by_season = calc_points_by_season(rows)
-    peak = max(by_season, key=lambda item: item["total_points"])
-    print(f"Пиковый сезон: {peak['season']} ({peak['total_points']} очков, среднее {peak['avg_points']:.2f})")
     divisions = compare_divisions(rows)
-    for name, stats in divisions.items():
-        print(f"{name}: строк={stats['rows']}, среднее очков={stats['avg_points']:.2f}, очки/матч={stats['points_per_match']:.3f}")
     ppm_stats = calc_points_per_match(rows)
-    best_ppm = ppm_stats["best_row"]
-    print(
-        f"Очки/матчи: среднее={ppm_stats['average']:.3f}, лучший сезон={best_ppm['team_name']} "
-        f"({best_ppm['season']}, {best_ppm['points']}/{best_ppm['played']}={best_ppm['points_per_match']:.3f})"
+
+    report_text = format_report(
+        rows,
+        summary,
+        ranked_teams,
+        seasons_count,
+        best_season,
+        by_season,
+        divisions,
+        ppm_stats,
     )
+    print(report_text)
+    save_report(report_text)
 
 
 if __name__ == "__main__":

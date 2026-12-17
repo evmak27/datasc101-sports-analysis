@@ -39,6 +39,46 @@ def find_best_single_season(rows):
     return max(rows, key=lambda row: row["points"])
 
 
+def calc_points_by_season(rows):
+    grouped = {}
+    for row in rows:
+        season = row["season"]
+        grouped.setdefault(season, []).append(row["points"])
+    result = []
+    for season in sorted(grouped):
+        season_points = grouped[season]
+        result.append(
+            {
+                "season": season,
+                "teams": len(season_points),
+                "total_points": sum(season_points),
+                "avg_points": sum(season_points) / len(season_points),
+            }
+        )
+    return result
+
+
+def compare_divisions(rows):
+    grouped = {}
+    for row in rows:
+        division = row["division"]
+        grouped.setdefault(division, []).append(row)
+    comparison = {}
+    for division, items in sorted(grouped.items()):
+        total_points = sum(item["points"] for item in items)
+        total_played = sum(item["played"] for item in items)
+        total_goals = sum(item["goals_for"] for item in items)
+        comparison[division] = {
+            "rows": len(items),
+            "total_points": total_points,
+            "avg_points": total_points / len(items),
+            "avg_played": total_played / len(items),
+            "avg_goals": total_goals / len(items),
+            "points_per_match": total_points / total_played,
+        }
+    return comparison
+
+
 def main():
     rows = load_standings()
     print(f"Количество строк: {count_rows(rows)}")
@@ -49,6 +89,12 @@ def main():
     print(f"Лидер по сумме очков: {top_team} ({top_points} за {seasons_count[top_team]} сезонов)")
     best = find_best_single_season(rows)
     print(f"Рекорд за один сезон: {best['team_name']} ({best['season']}, {best['division']}) — {best['points']} очков")
+    by_season = calc_points_by_season(rows)
+    peak = max(by_season, key=lambda item: item["total_points"])
+    print(f"Пиковый сезон: {peak['season']} ({peak['total_points']} очков, среднее {peak['avg_points']:.2f})")
+    divisions = compare_divisions(rows)
+    for name, stats in divisions.items():
+        print(f"{name}: строк={stats['rows']}, среднее очков={stats['avg_points']:.2f}, очки/матч={stats['points_per_match']:.3f}")
 
 
 if __name__ == "__main__":

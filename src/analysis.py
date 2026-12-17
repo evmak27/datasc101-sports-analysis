@@ -276,6 +276,43 @@ def plot_by_season(by_season, output_dir=CHARTS_DIR):
     plt.close(fig)
 
 
+def plot_by_team(ranked_teams, output_dir=CHARTS_DIR):
+    output_dir.mkdir(parents=True, exist_ok=True)
+    top_ten = ranked_teams[:10]
+    teams = [item[0] for item in top_ten]
+    points = [item[1] for item in top_ten]
+
+    fig, ax = plt.subplots(figsize=(11, 6))
+    colors = ["#0b559f" if idx < 5 else "#4e8cc2" for idx in range(len(teams))]
+    bars = ax.bar(teams, points, color=colors, width=0.65, edgecolor="#1c355e", linewidth=0.7)
+
+    ax.set_ylim(bottom=0, top=max(points) * 1.14)
+    for bar, value in zip(bars, points):
+        ax.text(
+            bar.get_x() + bar.get_width() / 2,
+            value + max(points) * 0.015,
+            f"{value}",
+            ha="center",
+            va="bottom",
+            fontsize=9.5,
+            fontweight="bold",
+            color="#1a1a1a",
+        )
+
+    ax.set_title("Топ-10 команд по сумме набранных очков (2004–2023)", fontsize=13, fontweight="bold", pad=12)
+    ax.set_xlabel("Команда", fontsize=11)
+    ax.set_ylabel("Суммарные очки, шт.", fontsize=11)
+    ax.set_xticks(range(len(teams)))
+    ax.set_xticklabels(teams, rotation=32, ha="right", fontsize=9.5)
+    ax.grid(axis="y", linestyle="--", alpha=0.5)
+    ax.set_axisbelow(True)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+    fig.savefig(output_dir / "by_team.png", dpi=160, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     rows = load_standings()
     summary = calc_points_summary(rows)
@@ -300,6 +337,7 @@ def main():
     print(report_text)
     save_report(report_text)
     plot_by_season(by_season)
+    plot_by_team(ranked_teams)
 
 
 if __name__ == "__main__":

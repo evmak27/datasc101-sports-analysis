@@ -184,8 +184,8 @@ def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_se
         f"Максимум очков за сезон: {summary['max']}",
         "",
         "3. Лидеры среди команд",
-        f"Лидер по сумме очков за все сезоны: {top_team} — {top_points} очков (сезонов: {seasons_count[top_team]})",
-        f"Рекорд по очкам за один сезон: {best_season['team_name']} ({best_season['season']}, {best_season['division']}) — {best_season['points']} очков в {best_season['played']} матчах",
+        f"Лидер по сумме очков за все сезоны: {top_team} - {top_points} очков (сезонов: {seasons_count[top_team]})",
+        f"Рекорд по очкам за один сезон: {best_season['team_name']} ({best_season['season']}, {best_season['division']}) - {best_season['points']} очков в {best_season['played']} матчах",
         "Топ-10 команд по сумме очков:",
     ]
 
@@ -196,8 +196,8 @@ def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_se
         [
             "",
             "4. Очки по сезонам в хронологическом порядке",
-            f"Пиковый сезон: {peak_season['season']} — {peak_season['total_points']} очков (в среднем {peak_season['avg_points']:.2f} на команду)",
-            f"Самый низкорезультативный сезон: {low_season['season']} — {low_season['total_points']} очков (в среднем {low_season['avg_points']:.2f} на команду)",
+            f"Пиковый сезон: {peak_season['season']} - {peak_season['total_points']} очков (в среднем {peak_season['avg_points']:.2f} на команду)",
+            f"Самый низкорезультативный сезон: {low_season['season']} - {low_season['total_points']} очков (в среднем {low_season['avg_points']:.2f} на команду)",
         ]
     )
 
@@ -226,11 +226,11 @@ def format_report(rows, summary, ranked_teams, seasons_count, best_season, by_se
             "",
             "6. Вычисляемая метрика: очки / матчи (points_per_match)",
             f"Среднее значение по всему датасету: {ppm_stats['average']:.3f} очка/матч",
-            f"Лучший результат за сезон: {best_ppm['team_name']} ({best_ppm['season']}, {best_ppm['division']}) — "
+            f"Лучший результат за сезон: {best_ppm['team_name']} ({best_ppm['season']}, {best_ppm['division']}) - "
             f"{best_ppm['points']}/{best_ppm['played']} = {best_ppm['points_per_match']:.3f} очка/матч",
-            f"Худший результат за сезон: {worst_ppm['team_name']} ({worst_ppm['season']}, {worst_ppm['division']}) — "
+            f"Худший результат за сезон: {worst_ppm['team_name']} ({worst_ppm['season']}, {worst_ppm['division']}) - "
             f"{worst_ppm['points']}/{worst_ppm['played']} = {worst_ppm['points_per_match']:.3f} очка/матч",
-            f"Лучший средний показатель за все сезоны: {best_team_ppm} — {best_team_ppm_val:.3f} очка/матч",
+            f"Лучший средний показатель за все сезоны: {best_team_ppm} - {best_team_ppm_val:.3f} очка/матч",
         ]
     )
 
@@ -265,7 +265,7 @@ def plot_by_season(by_season, output_dir=CHARTS_DIR):
         color="#d62728",
     )
 
-    ax.set_title("Динамика среднего количества очков за сезон (2004–2023)", fontsize=13, fontweight="bold", pad=12)
+    ax.set_title("Динамика среднего количества очков за сезон (2004-2023)", fontsize=13, fontweight="bold", pad=12)
     ax.set_xlabel("Сезон (год начала)", fontsize=11)
     ax.set_ylabel("Среднее количество очков, шт.", fontsize=11)
     ax.set_xticks(seasons)
@@ -303,7 +303,7 @@ def plot_by_team(ranked_teams, output_dir=CHARTS_DIR):
             color="#1a1a1a",
         )
 
-    ax.set_title("Топ-10 команд по сумме набранных очков (2004–2023)", fontsize=13, fontweight="bold", pad=12)
+    ax.set_title("Топ-10 команд по сумме набранных очков (2004-2023)", fontsize=13, fontweight="bold", pad=12)
     ax.set_xlabel("Команда", fontsize=11)
     ax.set_ylabel("Суммарные очки, шт.", fontsize=11)
     ax.set_xticks(range(len(teams)))
@@ -340,7 +340,7 @@ def plot_distribution(rows, output_dir=CHARTS_DIR):
         label=f"Медиана: {median_val:.2f} очка",
     )
 
-    ax.set_title("Распределение набранных очков команд за сезон (2004–2023)", fontsize=13, fontweight="bold", pad=12)
+    ax.set_title("Распределение набранных очков команд за сезон (2004-2023)", fontsize=13, fontweight="bold", pad=12)
     ax.set_xlabel("Набранные очки за сезон, шт.", fontsize=11)
     ax.set_ylabel("Количество команд-сезонов, шт.", fontsize=11)
     ax.grid(axis="y", linestyle="--", alpha=0.5)

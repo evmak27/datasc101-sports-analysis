@@ -124,9 +124,11 @@ def calc_points_per_match(rows):
 
 def run_numpy_analysis(rows):
     values = np.array([row["points"] for row in rows], dtype=float)
+    goals = np.array([row["goals_for"] for row in rows], dtype=float)
     above_average = values[values > values.mean()]
     table = np.array([[row["played"], row["points"]] for row in rows], dtype=int)
     table_slice = table[:3, :2]
+    correlation = float(np.corrcoef(goals, values)[0, 1])
     return {
         "values_shape": values.shape,
         "values_mean": float(values.mean()),
@@ -135,6 +137,7 @@ def run_numpy_analysis(rows):
         "above_average_count": int(len(above_average)),
         "table_shape": table.shape,
         "table_slice": table_slice,
+        "goals_points_corr": correlation,
     }
 
 
@@ -150,6 +153,7 @@ def format_numpy_section(numpy_stats):
         f"Двумерный массив table ([played, points]): shape = {numpy_stats['table_shape']}",
         "Срез table[:3, :2]:",
         str(numpy_stats["table_slice"]),
+        f"Корреляция забитых голов и очков (np.corrcoef): r = {numpy_stats['goals_points_corr']:.3f}",
     ]
     return "\n".join(lines)
 
@@ -313,6 +317,78 @@ def plot_by_team(ranked_teams, output_dir=CHARTS_DIR):
     plt.close(fig)
 
 
+def plot_distribution(rows, output_dir=CHARTS_DIR):
+    output_dir.mkdir(parents=True, exist_ok=True)
+    points = np.array([row["points"] for row in rows], dtype=float)
+    mean_val = float(points.mean())
+    median_val = float(np.median(points))
+
+    fig, ax = plt.subplots(figsize=(10, 5.5))
+    ax.hist(points, bins=20, color="#3b82f6", alpha=0.75, edgecolor="#1e3a8a", linewidth=0.8)
+    ax.axvline(
+        mean_val,
+        color="#dc2626",
+        linestyle="--",
+        linewidth=2,
+        label=f"Среднее: {mean_val:.2f} очка",
+    )
+    ax.axvline(
+        median_val,
+        color="#16a34a",
+        linestyle="-.",
+        linewidth=2,
+        label=f"Медиана: {median_val:.2f} очка",
+    )
+
+    ax.set_title("Распределение набранных очков команд за сезон (2004–2023)", fontsize=13, fontweight="bold", pad=12)
+    ax.set_xlabel("Набранные очки за сезон, шт.", fontsize=11)
+    ax.set_ylabel("Количество команд-сезонов, шт.", fontsize=11)
+    ax.grid(axis="y", linestyle="--", alpha=0.5)
+    ax.set_axisbelow(True)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.legend(loc="upper right", frameon=True)
+
+    fig.savefig(output_dir / "distribution.png", dpi=160, bbox_inches="tight")
+    plt.close(fig)
+
+
+def plot_scatter(rows, output_dir=CHARTS_DIR):
+    output_dir.mkdir(parents=True, exist_ok=True)
+    styles = {
+        "Premier League": {"color": "#2563eb", "label": "Premier League (38 матчей)"},
+        "Championship": {"color": "#ea580c", "label": "Championship (46 матчей)"},
+    }
+
+    fig, ax = plt.subplots(figsize=(10, 6))
+    for division, style in styles.items():
+        subset = [row for row in rows if row["division"] == division]
+        x_vals = [row["goals_for"] for row in subset]
+        y_vals = [row["points"] for row in subset]
+        ax.scatter(
+            x_vals,
+            y_vals,
+            alpha=0.58,
+            s=36,
+            color=style["color"],
+            edgecolors="white",
+            linewidth=0.4,
+            label=style["label"],
+        )
+
+    ax.set_title("Зависимость набранных очков от забитых голов по дивизионам", fontsize=13, fontweight="bold", pad=12)
+    ax.set_xlabel("Забитые голы за сезон, шт.", fontsize=11)
+    ax.set_ylabel("Набранные очки за сезон, шт.", fontsize=11)
+    ax.grid(True, linestyle="--", alpha=0.5)
+    ax.set_axisbelow(True)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.legend(loc="upper left", frameon=True)
+
+    fig.savefig(output_dir / "scatter.png", dpi=160, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     rows = load_standings()
     summary = calc_points_summary(rows)
@@ -338,6 +414,8 @@ def main():
     save_report(report_text)
     plot_by_season(by_season)
     plot_by_team(ranked_teams)
+    plot_distribution(rows)
+    plot_scatter(rows)
 
 
 if __name__ == "__main__":
